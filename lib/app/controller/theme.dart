@@ -279,7 +279,7 @@ class ThemeServiceProvider with ChangeNotifier {
     );
   }
 
-  static void setSystemUIOverlayStyle({bool isDark = false}) {
+  static void setSystemUIOverlayStyle({bool isDark = true}) {
     if (isDark) {
       SystemChrome.setSystemUIOverlayStyle(
         const SystemUiOverlayStyle(

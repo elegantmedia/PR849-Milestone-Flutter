@@ -44,7 +44,7 @@ class _Step5State extends State<Step5> {
                   l10n.diagnoseFunctionHistory,
                   style: context.headlineTitle(color: colors.onSurface),
                 ),
-                const SizedBox(height: 24),
+                Gaps.gapLg24,
                 QuestionField(
                   title: l10n.diagnoseDailyLifeQuestion,
                   options: [
@@ -57,13 +57,13 @@ class _Step5State extends State<Step5> {
                   selectedValue: _dailyLifeImpact,
                   onSelected: (value) => setState(() => _dailyLifeImpact = value),
                 ),
-                const SizedBox(height: 24),
+                Gaps.gapLg24,
                 TextQuestionField(
                   title: l10n.diagnoseGoalQuestion,
                   controller: _goalController,
                   hintText: l10n.diagnoseRelevantHint,
                 ),
-                const SizedBox(height: 24),
+                Gaps.gapLg24,
                 QuestionField(
                   title: l10n.diagnosePreviousInjuryQuestion,
                   options: [
@@ -73,7 +73,7 @@ class _Step5State extends State<Step5> {
                   selectedValue: _previousInjury,
                   onSelected: (value) => setState(() => _previousInjury = value),
                 ),
-                const SizedBox(height: 24),
+                Gaps.gapLg24,
                 QuestionField(
                   title: l10n.diagnoseTreatmentQuestion,
                   options: [
@@ -88,7 +88,7 @@ class _Step5State extends State<Step5> {
                   selectedValue: _treatment,
                   onSelected: (value) => setState(() => _treatment = value),
                 ),
-                const SizedBox(height: 24),
+                Gaps.gapLg24,
                 TextQuestionField(
                   title: l10n.diagnoseOtherContext,
                   description: l10n.diagnoseOtherContextDescription,

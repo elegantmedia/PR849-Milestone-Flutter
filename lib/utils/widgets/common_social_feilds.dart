@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:milestone/app/controller/controller.dart';
 import 'package:milestone/utils/extensions/context_extensions.dart';
+import 'package:milestone/utils/widgets/relative_gap.dart';
 
 class CommonSocialField extends StatelessWidget {
   const CommonSocialField({
@@ -33,7 +34,7 @@ class CommonSocialField extends StatelessWidget {
           child: Row(
             children: [
               Expanded(child: Text(label, style: context.bodyDefault())),
-              const SizedBox(width: 16),
+              Gaps.gapMd16,
               Icon(icon, size: 24, color: colors.secondary),
             ],
           ),

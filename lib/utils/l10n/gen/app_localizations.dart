@@ -1213,6 +1213,666 @@ abstract class AppLocalizations {
   /// **'Programs'**
   String get programs;
 
+  /// No description provided for @programsAll.
+  ///
+  /// In en, this message translates to:
+  /// **'All'**
+  String get programsAll;
+
+  /// No description provided for @programsKnee.
+  ///
+  /// In en, this message translates to:
+  /// **'Knee'**
+  String get programsKnee;
+
+  /// No description provided for @programsThigh.
+  ///
+  /// In en, this message translates to:
+  /// **'Thigh'**
+  String get programsThigh;
+
+  /// No description provided for @programsFootAndAnkle.
+  ///
+  /// In en, this message translates to:
+  /// **'Foot & Ankle'**
+  String get programsFootAndAnkle;
+
+  /// No description provided for @programsShoulders.
+  ///
+  /// In en, this message translates to:
+  /// **'Shoulders'**
+  String get programsShoulders;
+
+  /// No description provided for @programsSearch.
+  ///
+  /// In en, this message translates to:
+  /// **'Search Programs'**
+  String get programsSearch;
+
+  /// No description provided for @programsExamples.
+  ///
+  /// In en, this message translates to:
+  /// **'Example programs'**
+  String get programsExamples;
+
+  /// No description provided for @programsNoResults.
+  ///
+  /// In en, this message translates to:
+  /// **'No programs found'**
+  String get programsNoResults;
+
+  /// No description provided for @programsDuration.
+  ///
+  /// In en, this message translates to:
+  /// **'DURATION'**
+  String get programsDuration;
+
+  /// No description provided for @programsStructure.
+  ///
+  /// In en, this message translates to:
+  /// **'STRUCTURE'**
+  String get programsStructure;
+
+  /// No description provided for @programsHowItProgresses.
+  ///
+  /// In en, this message translates to:
+  /// **'HOW IT PROGRESSES'**
+  String get programsHowItProgresses;
+
+  /// No description provided for @programsExamplePhases.
+  ///
+  /// In en, this message translates to:
+  /// **'Example phases'**
+  String get programsExamplePhases;
+
+  /// No description provided for @programsPhaseUnavailable.
+  ///
+  /// In en, this message translates to:
+  /// **'Phase details are not yet available.'**
+  String get programsPhaseUnavailable;
+
+  /// No description provided for @programsPhaseOne.
+  ///
+  /// In en, this message translates to:
+  /// **'Deload and Tissue Healing'**
+  String get programsPhaseOne;
+
+  /// No description provided for @programsPhaseTwo.
+  ///
+  /// In en, this message translates to:
+  /// **'Intro to Plyometrics'**
+  String get programsPhaseTwo;
+
+  /// No description provided for @programsPhaseThree.
+  ///
+  /// In en, this message translates to:
+  /// **'Deloading Phase'**
+  String get programsPhaseThree;
+
+  /// Example phase duration and session count
+  ///
+  /// In en, this message translates to:
+  /// **'Weeks {weeks} | {sessions} Sessions'**
+  String programsWeeksAndSessions(String weeks, int sessions);
+
+  /// No description provided for @programsStart.
+  ///
+  /// In en, this message translates to:
+  /// **'Start Program'**
+  String get programsStart;
+
+  /// No description provided for @programsStartUnavailable.
+  ///
+  /// In en, this message translates to:
+  /// **'Starting a program is not yet available.'**
+  String get programsStartUnavailable;
+
+  /// No description provided for @injuryDetailsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Tell us more about the injury'**
+  String get injuryDetailsTitle;
+
+  /// No description provided for @injuryDetailsTime.
+  ///
+  /// In en, this message translates to:
+  /// **'1. Time since injury or surgery'**
+  String get injuryDetailsTime;
+
+  /// No description provided for @injuryDetailsDays.
+  ///
+  /// In en, this message translates to:
+  /// **'0–4 days'**
+  String get injuryDetailsDays;
+
+  /// No description provided for @injuryDetailsTwoWeeks.
+  ///
+  /// In en, this message translates to:
+  /// **'5 days to under 2 weeks'**
+  String get injuryDetailsTwoWeeks;
+
+  /// No description provided for @injuryDetailsFourWeeks.
+  ///
+  /// In en, this message translates to:
+  /// **'2 weeks to under 4 weeks'**
+  String get injuryDetailsFourWeeks;
+
+  /// No description provided for @injuryDetailsOverFourWeeks.
+  ///
+  /// In en, this message translates to:
+  /// **'4 weeks or more'**
+  String get injuryDetailsOverFourWeeks;
+
+  /// No description provided for @injuryDetailsMechanism.
+  ///
+  /// In en, this message translates to:
+  /// **'2. Mechanism of injury'**
+  String get injuryDetailsMechanism;
+
+  /// No description provided for @injuryDetailsSymptoms.
+  ///
+  /// In en, this message translates to:
+  /// **'3. Do you exhibit any of these symptoms?'**
+  String get injuryDetailsSymptoms;
+
+  /// No description provided for @injuryDetailsNumbness.
+  ///
+  /// In en, this message translates to:
+  /// **'Numbness or tingling down your limb'**
+  String get injuryDetailsNumbness;
+
+  /// No description provided for @injuryDetailsWeakness.
+  ///
+  /// In en, this message translates to:
+  /// **'Weakness down your limb'**
+  String get injuryDetailsWeakness;
+
+  /// No description provided for @injuryDetailsBladder.
+  ///
+  /// In en, this message translates to:
+  /// **'Loss of bladder or bowel control'**
+  String get injuryDetailsBladder;
+
+  /// No description provided for @injuryDetailsWeightLoss.
+  ///
+  /// In en, this message translates to:
+  /// **'Unexplained weight loss'**
+  String get injuryDetailsWeightLoss;
+
+  /// No description provided for @injuryDetailsPain.
+  ///
+  /// In en, this message translates to:
+  /// **'4. Pain rating'**
+  String get injuryDetailsPain;
+
+  /// No description provided for @injuryDetailsGoal.
+  ///
+  /// In en, this message translates to:
+  /// **'5. Write your goal for recovery'**
+  String get injuryDetailsGoal;
+
+  /// No description provided for @injuryDetailsGoalHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter your goal for recovery'**
+  String get injuryDetailsGoalHint;
+
+  /// No description provided for @injuryDetailsUnavailable.
+  ///
+  /// In en, this message translates to:
+  /// **'Submission is not yet available. Your answers will not be saved.'**
+  String get injuryDetailsUnavailable;
+
+  /// No description provided for @injuryDetailsPreviewNotice.
+  ///
+  /// In en, this message translates to:
+  /// **'Preview only: your answers will not be submitted or saved.'**
+  String get injuryDetailsPreviewNotice;
+
+  /// No description provided for @phasePreview.
+  ///
+  /// In en, this message translates to:
+  /// **'Example overview — no program has been started.'**
+  String get phasePreview;
+
+  /// No description provided for @phaseSampleNotice.
+  ///
+  /// In en, this message translates to:
+  /// **'Example progress and assessments only — no program has been started.'**
+  String get phaseSampleNotice;
+
+  /// No description provided for @sessionPhaseTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Phase {number}'**
+  String sessionPhaseTitle(int number);
+
+  /// No description provided for @sessionHome.
+  ///
+  /// In en, this message translates to:
+  /// **'Home Variant'**
+  String get sessionHome;
+
+  /// No description provided for @sessionGym.
+  ///
+  /// In en, this message translates to:
+  /// **'Gym Variant'**
+  String get sessionGym;
+
+  /// No description provided for @sessionExercise.
+  ///
+  /// In en, this message translates to:
+  /// **'Exercise Program'**
+  String get sessionExercise;
+
+  /// No description provided for @sessionRunning.
+  ///
+  /// In en, this message translates to:
+  /// **'Running Program'**
+  String get sessionRunning;
+
+  /// No description provided for @sessionExampleNotice.
+  ///
+  /// In en, this message translates to:
+  /// **'Explore example activities for this phase. This is not a treatment plan; selections are not saved.'**
+  String get sessionExampleNotice;
+
+  /// No description provided for @sessionSelectWeek.
+  ///
+  /// In en, this message translates to:
+  /// **'SELECT WEEK'**
+  String get sessionSelectWeek;
+
+  /// No description provided for @sessionWeek.
+  ///
+  /// In en, this message translates to:
+  /// **'Week {number}'**
+  String sessionWeek(int number);
+
+  /// No description provided for @sessionSelect.
+  ///
+  /// In en, this message translates to:
+  /// **'SESSION'**
+  String get sessionSelect;
+
+  /// No description provided for @sessionLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Session {number}'**
+  String sessionLabel(int number);
+
+  /// No description provided for @sessionProgress.
+  ///
+  /// In en, this message translates to:
+  /// **'{completed}/{total} activities completed'**
+  String sessionProgress(int completed, int total);
+
+  /// No description provided for @sessionDemoUnavailable.
+  ///
+  /// In en, this message translates to:
+  /// **'Demo not available'**
+  String get sessionDemoUnavailable;
+
+  /// No description provided for @sessionDemo.
+  ///
+  /// In en, this message translates to:
+  /// **'Demo'**
+  String get sessionDemo;
+
+  /// No description provided for @sessionDemoPreview.
+  ///
+  /// In en, this message translates to:
+  /// **'View example details'**
+  String get sessionDemoPreview;
+
+  /// No description provided for @taskPreviewNotice.
+  ///
+  /// In en, this message translates to:
+  /// **'Example details only, not a treatment plan. Changes are not saved.'**
+  String get taskPreviewNotice;
+
+  /// No description provided for @taskDetailsUnavailable.
+  ///
+  /// In en, this message translates to:
+  /// **'Not available'**
+  String get taskDetailsUnavailable;
+
+  /// No description provided for @taskExampleTip.
+  ///
+  /// In en, this message translates to:
+  /// **'Example tip'**
+  String get taskExampleTip;
+
+  /// No description provided for @taskSessionHeading.
+  ///
+  /// In en, this message translates to:
+  /// **'THIS SESSION'**
+  String get taskSessionHeading;
+
+  /// No description provided for @taskExampleLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Example task {number}'**
+  String taskExampleLabel(int number);
+
+  /// No description provided for @taskMarkCompleted.
+  ///
+  /// In en, this message translates to:
+  /// **'Mark as Completed'**
+  String get taskMarkCompleted;
+
+  /// No description provided for @sessionSampleTowel.
+  ///
+  /// In en, this message translates to:
+  /// **'Towel Scrunch Exercise'**
+  String get sessionSampleTowel;
+
+  /// No description provided for @sessionSampleEccentric.
+  ///
+  /// In en, this message translates to:
+  /// **'Eccentric Calf Lowering'**
+  String get sessionSampleEccentric;
+
+  /// No description provided for @sessionSampleRaises.
+  ///
+  /// In en, this message translates to:
+  /// **'Double-Leg Calf Raises'**
+  String get sessionSampleRaises;
+
+  /// No description provided for @sessionSamplePlantar.
+  ///
+  /// In en, this message translates to:
+  /// **'Plantar Fascia Stretch'**
+  String get sessionSamplePlantar;
+
+  /// No description provided for @sessionSampleCalf.
+  ///
+  /// In en, this message translates to:
+  /// **'Calf Stretches'**
+  String get sessionSampleCalf;
+
+  /// No description provided for @sessionSampleSets.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} sets'**
+  String sessionSampleSets(int count);
+
+  /// No description provided for @sessionSampleHold20.
+  ///
+  /// In en, this message translates to:
+  /// **'20 sec hold'**
+  String get sessionSampleHold20;
+
+  /// No description provided for @sessionSampleReps.
+  ///
+  /// In en, this message translates to:
+  /// **'10–12 reps'**
+  String get sessionSampleReps;
+
+  /// No description provided for @sessionSampleReps15.
+  ///
+  /// In en, this message translates to:
+  /// **'15 reps (2 sec up, 2 sec down)'**
+  String get sessionSampleReps15;
+
+  /// No description provided for @sessionSampleHold30.
+  ///
+  /// In en, this message translates to:
+  /// **'30 sec hold'**
+  String get sessionSampleHold30;
+
+  /// No description provided for @sessionSampleEach.
+  ///
+  /// In en, this message translates to:
+  /// **'30 sec each side'**
+  String get sessionSampleEach;
+
+  /// No description provided for @sessionSampleRunningActivity.
+  ///
+  /// In en, this message translates to:
+  /// **'Example running activity {number}'**
+  String sessionSampleRunningActivity(int number);
+
+  /// No description provided for @phaseSampleWeekOne.
+  ///
+  /// In en, this message translates to:
+  /// **'Week 01'**
+  String get phaseSampleWeekOne;
+
+  /// No description provided for @phaseSampleWeekTwo.
+  ///
+  /// In en, this message translates to:
+  /// **'Week 02'**
+  String get phaseSampleWeekTwo;
+
+  /// No description provided for @phaseCompleted.
+  ///
+  /// In en, this message translates to:
+  /// **'Completed'**
+  String get phaseCompleted;
+
+  /// No description provided for @phaseLocked.
+  ///
+  /// In en, this message translates to:
+  /// **'Locked'**
+  String get phaseLocked;
+
+  /// Example milestone assessment title
+  ///
+  /// In en, this message translates to:
+  /// **'Milestone {number} Assessment'**
+  String phaseMilestone(int number);
+
+  /// Program progress percentage
+  ///
+  /// In en, this message translates to:
+  /// **'{percent}% completed'**
+  String phaseProgress(int percent);
+
+  /// No description provided for @phaseLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'PHASE'**
+  String get phaseLabel;
+
+  /// No description provided for @phaseAllAssessments.
+  ///
+  /// In en, this message translates to:
+  /// **'ALL ASSESSMENTS'**
+  String get phaseAllAssessments;
+
+  /// No description provided for @phaseAssessmentsUnavailable.
+  ///
+  /// In en, this message translates to:
+  /// **'Assessments are not yet available.'**
+  String get phaseAssessmentsUnavailable;
+
+  /// No description provided for @assessmentPreviewNotice.
+  ///
+  /// In en, this message translates to:
+  /// **'Example assessments only. No results are recorded.'**
+  String get assessmentPreviewNotice;
+
+  /// No description provided for @assessmentAllTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'All Assessments'**
+  String get assessmentAllTitle;
+
+  /// No description provided for @assessmentHistoryTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Assessment History'**
+  String get assessmentHistoryTitle;
+
+  /// No description provided for @assessmentHistoryEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'No pain ratings recorded yet.'**
+  String get assessmentHistoryEmpty;
+
+  /// No description provided for @assessmentHistoryEmptyHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Recorded assessment results will appear here. Preview ratings are not saved.'**
+  String get assessmentHistoryEmptyHint;
+
+  /// No description provided for @assessmentHistoryPass.
+  ///
+  /// In en, this message translates to:
+  /// **'Pass'**
+  String get assessmentHistoryPass;
+
+  /// No description provided for @assessmentHistoryNotPassed.
+  ///
+  /// In en, this message translates to:
+  /// **'Not Passed'**
+  String get assessmentHistoryNotPassed;
+
+  /// No description provided for @assessmentTaskTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Program Assessment 1'**
+  String get assessmentTaskTitle;
+
+  /// No description provided for @assessmentInstructions.
+  ///
+  /// In en, this message translates to:
+  /// **'Instructions'**
+  String get assessmentInstructions;
+
+  /// No description provided for @assessmentPreviewInstructions.
+  ///
+  /// In en, this message translates to:
+  /// **'Use the slider to explore a rating from 0 to 10. This example does not calculate clinical results.'**
+  String get assessmentPreviewInstructions;
+
+  /// No description provided for @assessmentPainRating.
+  ///
+  /// In en, this message translates to:
+  /// **'Pain Rating'**
+  String get assessmentPainRating;
+
+  /// No description provided for @assessmentNext.
+  ///
+  /// In en, this message translates to:
+  /// **'Next'**
+  String get assessmentNext;
+
+  /// No description provided for @assessmentExamplePass.
+  ///
+  /// In en, this message translates to:
+  /// **'Example: Pass'**
+  String get assessmentExamplePass;
+
+  /// No description provided for @assessmentExampleNotPassed.
+  ///
+  /// In en, this message translates to:
+  /// **'Example: Not Passed'**
+  String get assessmentExampleNotPassed;
+
+  /// No description provided for @assessmentExampleWarning.
+  ///
+  /// In en, this message translates to:
+  /// **'Example warning only — this is not a clinical assessment result.'**
+  String get assessmentExampleWarning;
+
+  /// No description provided for @assessmentMilestoneDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'Example outcome measures for this milestone.'**
+  String get assessmentMilestoneDescription;
+
+  /// No description provided for @assessmentFirstSteps.
+  ///
+  /// In en, this message translates to:
+  /// **'First steps in pain rating'**
+  String get assessmentFirstSteps;
+
+  /// No description provided for @assessmentKneeTest.
+  ///
+  /// In en, this message translates to:
+  /// **'Knee to wall test'**
+  String get assessmentKneeTest;
+
+  /// No description provided for @assessmentQuestion.
+  ///
+  /// In en, this message translates to:
+  /// **'Question {number}'**
+  String assessmentQuestion(int number);
+
+  /// No description provided for @assessmentExampleDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'Example assessment description.'**
+  String get assessmentExampleDescription;
+
+  /// No description provided for @assessmentTake.
+  ///
+  /// In en, this message translates to:
+  /// **'Take Assessment'**
+  String get assessmentTake;
+
+  /// No description provided for @assessmentHistory.
+  ///
+  /// In en, this message translates to:
+  /// **'History'**
+  String get assessmentHistory;
+
+  /// No description provided for @assessmentSubmit.
+  ///
+  /// In en, this message translates to:
+  /// **'Submit'**
+  String get assessmentSubmit;
+
+  /// No description provided for @assessmentActionUnavailable.
+  ///
+  /// In en, this message translates to:
+  /// **'Assessments and history are not yet available.'**
+  String get assessmentActionUnavailable;
+
+  /// No description provided for @assessmentSampleProgress.
+  ///
+  /// In en, this message translates to:
+  /// **'Example progress: {completed} / {total}'**
+  String assessmentSampleProgress(int completed, int total);
+
+  /// No description provided for @programsHamstringTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Hamstring strain Grade 3'**
+  String get programsHamstringTitle;
+
+  /// No description provided for @programsHamstringDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'A rehabilitation program for hamstring strain'**
+  String get programsHamstringDescription;
+
+  /// No description provided for @programsPlantarTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Plantar fascia Tear Rehabilitation'**
+  String get programsPlantarTitle;
+
+  /// No description provided for @programsPlantarDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'A rehabilitation program for plantar fascia tears'**
+  String get programsPlantarDescription;
+
+  /// Example program duration range
+  ///
+  /// In en, this message translates to:
+  /// **'{minimum}–{maximum} Weeks'**
+  String programsWeeks(int minimum, int maximum);
+
+  /// Number of phases in a program
+  ///
+  /// In en, this message translates to:
+  /// **'{count} Phases'**
+  String programsPhases(int count);
+
   /// Label for the My Progress bottom navigation tab
   ///
   /// In en, this message translates to:

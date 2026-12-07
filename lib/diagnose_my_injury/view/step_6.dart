@@ -30,22 +30,22 @@ class Step6 extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
                 Text(l10n.diagnoseReviewTitle, style: context.headlineTitle()),
-                const SizedBox(height: 24),
+                Gaps.gapLg24,
                 Text(
                   l10n.diagnoseReviewDescription,
                   style: context.bodyLarge(weight: FontWeight.w700),
                 ),
-                const SizedBox(height: 24),
+                Gaps.gapLg24,
                 AnswerReviewCard(
                   title: l10n.diagnoseReviewInjury,
                   answers: injuryAnswers,
                 ),
-                const SizedBox(height: 18),
+                Gaps.gapMd18,
                 AnswerReviewCard(
                   title: l10n.diagnoseReviewActivity,
                   answers: activityAnswers,
                 ),
-                const SizedBox(height: 18),
+                Gaps.gapMd18,
                 AnswerReviewCard(
                   title: l10n.diagnoseStepThreeTitle,
                   answers: onsetAnswers,

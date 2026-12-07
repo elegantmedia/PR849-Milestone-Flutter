@@ -86,20 +86,44 @@ class FixedGap extends StatelessWidget {
 /// ```
 class Gaps {
   Gaps._();
+  /// 2px gap (extra small)
+  static gap_pkg.Gap get gapXs2 => gap_pkg.Gap(AppSpacing.xs2);
+
   /// 4px gap (extra small)
   static gap_pkg.Gap get gapXs4 => gap_pkg.Gap(AppSpacing.xs4);
+
+  /// 6px gap (small)
+  static gap_pkg.Gap get gapSm6 => gap_pkg.Gap(AppSpacing.sm6);
 
   /// 8px gap (small)
   static gap_pkg.Gap get gapSm8 => gap_pkg.Gap(AppSpacing.sm8);
 
+  /// 10px gap (small)
+  static gap_pkg.Gap get gapSm10 => gap_pkg.Gap(AppSpacing.sm10);
+
   /// 12px gap (medium)
   static gap_pkg.Gap get gapMd12 => gap_pkg.Gap(AppSpacing.md12);
+
+  /// 14px gap (medium)
+  static gap_pkg.Gap get gapMd14 => gap_pkg.Gap(AppSpacing.md14);
 
   /// 16px gap (medium)
   static gap_pkg.Gap get gapMd16 => gap_pkg.Gap(AppSpacing.md16);
 
+  /// 18px gap (medium)
+  static gap_pkg.Gap get gapMd18 => gap_pkg.Gap(AppSpacing.md18);
+
+  /// 20px gap (large)
+  static gap_pkg.Gap get gapLg20 => gap_pkg.Gap(AppSpacing.lg20);
+
+  /// 22px gap (large)
+  static gap_pkg.Gap get gapLg22 => gap_pkg.Gap(AppSpacing.lg22);
+
   /// 24px gap (large)
   static gap_pkg.Gap get gapLg24 => gap_pkg.Gap(AppSpacing.lg24);
+
+  /// 28px gap (large)
+  static gap_pkg.Gap get gapLg28 => gap_pkg.Gap(AppSpacing.lg28);
 
   /// 32px gap (extra large)
   static gap_pkg.Gap get gapXl32 => gap_pkg.Gap(AppSpacing.xl32);
@@ -109,4 +133,7 @@ class Gaps {
 
   /// 48px gap (extra extra large)
   static gap_pkg.Gap get gapXxl48 => gap_pkg.Gap(AppSpacing.xxl48);
+
+  /// A gap with an unscaled, caller-supplied extent.
+  static gap_pkg.Gap fixed(double extent) => gap_pkg.Gap(extent);
 }

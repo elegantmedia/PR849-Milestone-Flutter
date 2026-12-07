@@ -40,19 +40,19 @@ class _HomePageState extends State<HomePage> {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Text(l10n.home, style: context.headline1()),
-              const SizedBox(height: 40),
+              Gaps.gapXl40,
               Text(
                 l10n.homeWelcomeBack,
                 style: context.headline3(color: colors.secondary),
               ),
-              const SizedBox(height: 12),
+              Gaps.gapMd12,
               Text(l10n.homeGreeting, style: context.headline1()),
-              const SizedBox(height: 4),
+              Gaps.gapXs4,
               Text(
                 l10n.homeRecoveryJourney,
                 style: context.bodyLarge(color: colors.onSurfaceVariant),
               ),
-              const SizedBox(height: 24),
+              Gaps.gapLg24,
               ProgressCard(
                 hasActiveProgram: false,
                 title: l10n.homeResumeProgress,
@@ -61,7 +61,7 @@ class _HomePageState extends State<HomePage> {
                 phase: l10n.homePhase,
                 nextSession: l10n.homeNextSession,
               ),
-              const SizedBox(height: 18),
+              Gaps.gapMd18,
               Row(
                 children: [
                   ActionCard(
@@ -72,13 +72,14 @@ class _HomePageState extends State<HomePage> {
                       Pages.diagnoseMyInjury.go(context);
                     },
                   ),
-                  const SizedBox(width: 10),
+                  Gaps.gapSm10,
                   ActionCard(
                     icon: Icons.menu_book_outlined,
                     color: colors.secondary,
                     label: l10n.homeAllPrograms,
+                    onTap: () => Pages.chat.go(context),
                   ),
-                  const SizedBox(width: 10),
+                  Gaps.gapSm10,
                   ActionCard(
                     icon: Icons.chat_outlined,
                     color: Colors.greenAccent,

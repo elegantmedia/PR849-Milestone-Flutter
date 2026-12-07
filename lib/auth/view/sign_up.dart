@@ -174,7 +174,7 @@ class _SignUpPageState extends State<SignUpPage> {
                             ),
                           ),
                         ),
-                        const SizedBox(width: 10),
+                        Gaps.gapSm10,
                         Expanded(
                           child: RichText(
                             textAlign: TextAlign.left,

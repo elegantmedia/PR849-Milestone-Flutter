@@ -76,7 +76,7 @@ class _ContactUsViewState extends State<ContactUsView> {
                             textAlign: TextAlign.center,
                             style: context.bodyLarge(height: 1.5),
                           ),
-                          const SizedBox(height: 40),
+                          Gaps.gapXl40,
                           CommonTextField.description(
                             controller: _messageController,
                             title: l10n.contactMessage,
@@ -85,7 +85,7 @@ class _ContactUsViewState extends State<ContactUsView> {
                             maxLines: 5,
                             validator: (value) => value == null || value.trim().isEmpty ? l10n.contactMessageRequired : null,
                           ),
-                          const SizedBox(height: 28),
+                          Gaps.gapLg28,
                           CommonButton.primary(
                             label: l10n.submit,
                             onPressed: _submit,
@@ -103,7 +103,7 @@ class _ContactUsViewState extends State<ContactUsView> {
                           icon: Icons.call,
                           onTap: widget.onCallUs ?? _showUnavailable,
                         ),
-                        const SizedBox(height: 12),
+                        Gaps.gapMd12,
                         CommonSocialField(
                           label: l10n.contactVisitWebsite,
                           icon: Icons.open_in_new,

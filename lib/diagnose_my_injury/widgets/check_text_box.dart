@@ -49,7 +49,7 @@ class CheckTextBox extends StatelessWidget {
                   ),
                   child: value ? Icon(Icons.check, color: colors.onPrimary, size: 18,weight: 1800) : null,
                 ),
-                const SizedBox(width: 16),
+                Gaps.gapMd16,
                 Expanded(
                   child: Text(
                     label,

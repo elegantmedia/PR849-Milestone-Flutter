@@ -60,21 +60,21 @@ class _Step4State extends State<Step4> {
                   l10n.diagnosePainProfile,
                   style: context.headlineTitle(color: colors.onSurface),
                 ),
-                const SizedBox(height: 24),
+                Gaps.gapLg24,
                 Text(
                   l10n.diagnosePainScaleDescription,
                   style: context.bodyLarge(weight: FontWeight.w700),
                 ),
-                const SizedBox(height: 14),
+                Gaps.gapMd14,
                 for (var index = 0; index < ratingTitles.length; index++) ...[
                   ProgressBarBox(
                     title: ratingTitles[index],
                     value: _painRatings[index],
                     onChanged: (value) => setState(() => _painRatings[index] = value),
                   ),
-                  if (index < ratingTitles.length - 1) const SizedBox(height: 10),
+                  if (index < ratingTitles.length - 1) Gaps.gapSm10,
                 ],
-                const SizedBox(height: 24),
+                Gaps.gapLg24,
                 QuestionField(
                   title: l10n.diagnosePainPattern,
                   options: [
@@ -84,7 +84,7 @@ class _Step4State extends State<Step4> {
                   selectedValue: _pattern,
                   onSelected: (value) => setState(() => _pattern = value),
                 ),
-                const SizedBox(height: 24),
+                Gaps.gapLg24,
                 QuestionField(
                   title: l10n.diagnoseNightPain,
                   options: [
@@ -95,7 +95,7 @@ class _Step4State extends State<Step4> {
                   selectedValue: _nightPain,
                   onSelected: (value) => setState(() => _nightPain = value),
                 ),
-                const SizedBox(height: 24),
+                Gaps.gapLg24,
                 QuestionField(
                   title: l10n.diagnosePainSensation,
                   description: l10n.diagnoseSelectAllThatApply,
@@ -115,22 +115,22 @@ class _Step4State extends State<Step4> {
                             });
                           },
                         ),
-                        if (index < sensations.length - 1) const SizedBox(height: 8),
+                        if (index < sensations.length - 1) Gaps.gapSm8,
                       ],
                     ],
                   ),
                 ),
-                const SizedBox(height: 24),
+                Gaps.gapLg24,
                 TextQuestionField(
                   title: l10n.diagnosePainWorse,
                   controller: _worseController,
                 ),
-                const SizedBox(height: 24),
+                Gaps.gapLg24,
                 TextQuestionField(
                   title: l10n.diagnosePainBetter,
                   controller: _betterController,
                 ),
-                const SizedBox(height: 24),
+                Gaps.gapLg24,
                 QuestionField(
                   title: l10n.diagnosePainSpreading,
                   options: [

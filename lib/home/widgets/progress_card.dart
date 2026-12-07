@@ -43,19 +43,19 @@ class ProgressCard extends StatelessWidget {
                 width: 64,
                 height: 64,
               ),
-              const SizedBox(height: 8),
+              Gaps.gapSm8,
               Text(
                 l10n.homeNoActivePrograms,
                 textAlign: TextAlign.center,
                 style: context.headline2(color: colors.onSurfaceVariant),
               ),
-              const SizedBox(height: 10),
+              Gaps.gapSm10,
               Text(
                 l10n.homeStartProgramPrompt,
                 textAlign: TextAlign.center,
                 style: context.bodyLarge(color: colors.onSurfaceVariant),
               ),
-              const SizedBox(height: 22),
+              Gaps.gapLg22,
               SizedBox(
                 width: double.infinity,
                 child:CommonButton.primary(
@@ -93,9 +93,9 @@ class ProgressCard extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Text(title, style: context.headline4(color: colors.secondary)),
-            const SizedBox(height: 6),
+            Gaps.gapSm6,
             Text(injury, style: context.headline2()),
-            const SizedBox(height: 16),
+            Gaps.gapMd16,
             Row(
               children: [
                 Expanded(
@@ -109,13 +109,13 @@ class ProgressCard extends StatelessWidget {
                     ),
                   ),
                 ),
-                const SizedBox(width: 16),
+                Gaps.gapMd16,
                 Text(progressLabel, style: context.bodyDefault(weight: FontWeight.w700)),
               ],
             ),
-            const SizedBox(height: 18),
+            Gaps.gapMd18,
             Text(phase, style: context.bodyDefault()),
-            const SizedBox(height: 20),
+            Gaps.gapLg20,
             SizedBox(
               width: double.infinity,
               child: CommonButton.primary(

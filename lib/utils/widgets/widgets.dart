@@ -6,6 +6,7 @@ export 'common_cir_loader.dart.dart';
 export 'common_date_picker.dart';
 export 'common_dialog.dart';
 export 'common_drop_down.dart';
+export 'common_search_bar.dart';
 export 'common_shimmer.dart';
 export 'common_social_feilds.dart';
 export 'connectivity_overlay.dart';

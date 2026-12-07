@@ -1,2 +1,2 @@
 export 'view/view.dart';
-export 'widget/widgets.dart';
+export 'widgets/widgets.dart';

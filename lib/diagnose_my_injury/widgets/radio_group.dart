@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:milestone/diagnose_my_injury/model/model.dart';
 import 'package:milestone/diagnose_my_injury/widgets/radio_button_box.dart';
+import 'package:milestone/utils/widgets/relative_gap.dart';
 
 class DiagnosisRadioGroup extends StatelessWidget {
   const DiagnosisRadioGroup({
@@ -25,7 +26,7 @@ class DiagnosisRadioGroup extends StatelessWidget {
             isSelected: options[index].value == selectedValue,
             onTap: () => onSelected(options[index].value),
           ),
-          if (index < options.length - 1) const SizedBox(height: 6),
+          if (index < options.length - 1) Gaps.gapSm6,
         ],
       ],
     );

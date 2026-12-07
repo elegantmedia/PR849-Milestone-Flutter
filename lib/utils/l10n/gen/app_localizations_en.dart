@@ -573,6 +573,364 @@ class AppLocalizationsEn extends AppLocalizations {
   String get programs => 'Programs';
 
   @override
+  String get programsAll => 'All';
+
+  @override
+  String get programsKnee => 'Knee';
+
+  @override
+  String get programsThigh => 'Thigh';
+
+  @override
+  String get programsFootAndAnkle => 'Foot & Ankle';
+
+  @override
+  String get programsShoulders => 'Shoulders';
+
+  @override
+  String get programsSearch => 'Search Programs';
+
+  @override
+  String get programsExamples => 'Example programs';
+
+  @override
+  String get programsNoResults => 'No programs found';
+
+  @override
+  String get programsDuration => 'DURATION';
+
+  @override
+  String get programsStructure => 'STRUCTURE';
+
+  @override
+  String get programsHowItProgresses => 'HOW IT PROGRESSES';
+
+  @override
+  String get programsExamplePhases => 'Example phases';
+
+  @override
+  String get programsPhaseUnavailable => 'Phase details are not yet available.';
+
+  @override
+  String get programsPhaseOne => 'Deload and Tissue Healing';
+
+  @override
+  String get programsPhaseTwo => 'Intro to Plyometrics';
+
+  @override
+  String get programsPhaseThree => 'Deloading Phase';
+
+  @override
+  String programsWeeksAndSessions(String weeks, int sessions) {
+    return 'Weeks $weeks | $sessions Sessions';
+  }
+
+  @override
+  String get programsStart => 'Start Program';
+
+  @override
+  String get programsStartUnavailable => 'Starting a program is not yet available.';
+
+  @override
+  String get injuryDetailsTitle => 'Tell us more about the injury';
+
+  @override
+  String get injuryDetailsTime => '1. Time since injury or surgery';
+
+  @override
+  String get injuryDetailsDays => '0–4 days';
+
+  @override
+  String get injuryDetailsTwoWeeks => '5 days to under 2 weeks';
+
+  @override
+  String get injuryDetailsFourWeeks => '2 weeks to under 4 weeks';
+
+  @override
+  String get injuryDetailsOverFourWeeks => '4 weeks or more';
+
+  @override
+  String get injuryDetailsMechanism => '2. Mechanism of injury';
+
+  @override
+  String get injuryDetailsSymptoms => '3. Do you exhibit any of these symptoms?';
+
+  @override
+  String get injuryDetailsNumbness => 'Numbness or tingling down your limb';
+
+  @override
+  String get injuryDetailsWeakness => 'Weakness down your limb';
+
+  @override
+  String get injuryDetailsBladder => 'Loss of bladder or bowel control';
+
+  @override
+  String get injuryDetailsWeightLoss => 'Unexplained weight loss';
+
+  @override
+  String get injuryDetailsPain => '4. Pain rating';
+
+  @override
+  String get injuryDetailsGoal => '5. Write your goal for recovery';
+
+  @override
+  String get injuryDetailsGoalHint => 'Enter your goal for recovery';
+
+  @override
+  String get injuryDetailsUnavailable => 'Submission is not yet available. Your answers will not be saved.';
+
+  @override
+  String get injuryDetailsPreviewNotice => 'Preview only: your answers will not be submitted or saved.';
+
+  @override
+  String get phasePreview => 'Example overview — no program has been started.';
+
+  @override
+  String get phaseSampleNotice => 'Example progress and assessments only — no program has been started.';
+
+  @override
+  String sessionPhaseTitle(int number) {
+    return 'Phase $number';
+  }
+
+  @override
+  String get sessionHome => 'Home Variant';
+
+  @override
+  String get sessionGym => 'Gym Variant';
+
+  @override
+  String get sessionExercise => 'Exercise Program';
+
+  @override
+  String get sessionRunning => 'Running Program';
+
+  @override
+  String get sessionExampleNotice => 'Explore example activities for this phase. This is not a treatment plan; selections are not saved.';
+
+  @override
+  String get sessionSelectWeek => 'SELECT WEEK';
+
+  @override
+  String sessionWeek(int number) {
+    return 'Week $number';
+  }
+
+  @override
+  String get sessionSelect => 'SESSION';
+
+  @override
+  String sessionLabel(int number) {
+    return 'Session $number';
+  }
+
+  @override
+  String sessionProgress(int completed, int total) {
+    return '$completed/$total activities completed';
+  }
+
+  @override
+  String get sessionDemoUnavailable => 'Demo not available';
+
+  @override
+  String get sessionDemo => 'Demo';
+
+  @override
+  String get sessionDemoPreview => 'View example details';
+
+  @override
+  String get taskPreviewNotice => 'Example details only, not a treatment plan. Changes are not saved.';
+
+  @override
+  String get taskDetailsUnavailable => 'Not available';
+
+  @override
+  String get taskExampleTip => 'Example tip';
+
+  @override
+  String get taskSessionHeading => 'THIS SESSION';
+
+  @override
+  String taskExampleLabel(int number) {
+    return 'Example task $number';
+  }
+
+  @override
+  String get taskMarkCompleted => 'Mark as Completed';
+
+  @override
+  String get sessionSampleTowel => 'Towel Scrunch Exercise';
+
+  @override
+  String get sessionSampleEccentric => 'Eccentric Calf Lowering';
+
+  @override
+  String get sessionSampleRaises => 'Double-Leg Calf Raises';
+
+  @override
+  String get sessionSamplePlantar => 'Plantar Fascia Stretch';
+
+  @override
+  String get sessionSampleCalf => 'Calf Stretches';
+
+  @override
+  String sessionSampleSets(int count) {
+    return '$count sets';
+  }
+
+  @override
+  String get sessionSampleHold20 => '20 sec hold';
+
+  @override
+  String get sessionSampleReps => '10–12 reps';
+
+  @override
+  String get sessionSampleReps15 => '15 reps (2 sec up, 2 sec down)';
+
+  @override
+  String get sessionSampleHold30 => '30 sec hold';
+
+  @override
+  String get sessionSampleEach => '30 sec each side';
+
+  @override
+  String sessionSampleRunningActivity(int number) {
+    return 'Example running activity $number';
+  }
+
+  @override
+  String get phaseSampleWeekOne => 'Week 01';
+
+  @override
+  String get phaseSampleWeekTwo => 'Week 02';
+
+  @override
+  String get phaseCompleted => 'Completed';
+
+  @override
+  String get phaseLocked => 'Locked';
+
+  @override
+  String phaseMilestone(int number) {
+    return 'Milestone $number Assessment';
+  }
+
+  @override
+  String phaseProgress(int percent) {
+    return '$percent% completed';
+  }
+
+  @override
+  String get phaseLabel => 'PHASE';
+
+  @override
+  String get phaseAllAssessments => 'ALL ASSESSMENTS';
+
+  @override
+  String get phaseAssessmentsUnavailable => 'Assessments are not yet available.';
+
+  @override
+  String get assessmentPreviewNotice => 'Example assessments only. No results are recorded.';
+
+  @override
+  String get assessmentAllTitle => 'All Assessments';
+
+  @override
+  String get assessmentHistoryTitle => 'Assessment History';
+
+  @override
+  String get assessmentHistoryEmpty => 'No pain ratings recorded yet.';
+
+  @override
+  String get assessmentHistoryEmptyHint => 'Recorded assessment results will appear here. Preview ratings are not saved.';
+
+  @override
+  String get assessmentHistoryPass => 'Pass';
+
+  @override
+  String get assessmentHistoryNotPassed => 'Not Passed';
+
+  @override
+  String get assessmentTaskTitle => 'Program Assessment 1';
+
+  @override
+  String get assessmentInstructions => 'Instructions';
+
+  @override
+  String get assessmentPreviewInstructions => 'Use the slider to explore a rating from 0 to 10. This example does not calculate clinical results.';
+
+  @override
+  String get assessmentPainRating => 'Pain Rating';
+
+  @override
+  String get assessmentNext => 'Next';
+
+  @override
+  String get assessmentExamplePass => 'Example: Pass';
+
+  @override
+  String get assessmentExampleNotPassed => 'Example: Not Passed';
+
+  @override
+  String get assessmentExampleWarning => 'Example warning only — this is not a clinical assessment result.';
+
+  @override
+  String get assessmentMilestoneDescription => 'Example outcome measures for this milestone.';
+
+  @override
+  String get assessmentFirstSteps => 'First steps in pain rating';
+
+  @override
+  String get assessmentKneeTest => 'Knee to wall test';
+
+  @override
+  String assessmentQuestion(int number) {
+    return 'Question $number';
+  }
+
+  @override
+  String get assessmentExampleDescription => 'Example assessment description.';
+
+  @override
+  String get assessmentTake => 'Take Assessment';
+
+  @override
+  String get assessmentHistory => 'History';
+
+  @override
+  String get assessmentSubmit => 'Submit';
+
+  @override
+  String get assessmentActionUnavailable => 'Assessments and history are not yet available.';
+
+  @override
+  String assessmentSampleProgress(int completed, int total) {
+    return 'Example progress: $completed / $total';
+  }
+
+  @override
+  String get programsHamstringTitle => 'Hamstring strain Grade 3';
+
+  @override
+  String get programsHamstringDescription => 'A rehabilitation program for hamstring strain';
+
+  @override
+  String get programsPlantarTitle => 'Plantar fascia Tear Rehabilitation';
+
+  @override
+  String get programsPlantarDescription => 'A rehabilitation program for plantar fascia tears';
+
+  @override
+  String programsWeeks(int minimum, int maximum) {
+    return '$minimum–$maximum Weeks';
+  }
+
+  @override
+  String programsPhases(int count) {
+    return '$count Phases';
+  }
+
+  @override
   String get myProgress => 'My Progress';
 
   @override

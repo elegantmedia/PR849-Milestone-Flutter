@@ -62,7 +62,7 @@ flutter:
   assets:
     - env/.env.development
     - assets/logo/
+    - assets/png/
     - assets/svg/
     # - env/.env.production
     # - env/.env.staging
-

@@ -38,7 +38,7 @@ class ActionCard extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Icon(icon, color: color, size: 30),
-                  const SizedBox(height: 24),
+                  Gaps.gapLg24,
                   Expanded(child: Text(label, style: context.bodyDefault())),
                   Align(
                     alignment: Alignment.bottomRight,

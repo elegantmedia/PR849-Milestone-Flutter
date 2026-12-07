@@ -133,7 +133,7 @@ class LegalInformationPage extends StatelessWidget {
                             ),
                           ),
                           if (i < displayParagraphs.length - 1)
-                            const SizedBox(height: 20),
+                            Gaps.gapLg20,
                         ],
                       ],
                     ),

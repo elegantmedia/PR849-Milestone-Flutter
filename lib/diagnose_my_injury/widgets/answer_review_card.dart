@@ -30,7 +30,7 @@ class AnswerReviewCard extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
             Text(title, style: context.headline2()),
-            const SizedBox(height: 18),
+            Gaps.gapMd18,
             for (var index = 0; index < entries.length; index++) ...[
               Row(
                 crossAxisAlignment: CrossAxisAlignment.start,
@@ -39,7 +39,7 @@ class AnswerReviewCard extends StatelessWidget {
                     flex: 2,
                     child: Text(entries[index].key, style: context.bodyDefault()),
                   ),
-                  const SizedBox(width: 12),
+                  Gaps.gapMd12,
                   Expanded(
                     flex: 3,
                     child: Text(
@@ -50,7 +50,7 @@ class AnswerReviewCard extends StatelessWidget {
                   ),
                 ],
               ),
-              if (index < entries.length - 1) const SizedBox(height: 18),
+              if (index < entries.length - 1) Gaps.gapMd18,
             ],
           ],
         ),

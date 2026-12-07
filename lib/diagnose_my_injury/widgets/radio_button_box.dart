@@ -61,7 +61,7 @@ class RadioButtonBox extends StatelessWidget {
                         )
                       : null,
                 ),
-                const SizedBox(width: 10),
+                Gaps.gapSm10,
                 Expanded(
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
@@ -74,7 +74,7 @@ class RadioButtonBox extends StatelessWidget {
                         ),
                       ),
                       if (description != null) ...[
-                        const SizedBox(height: 4),
+                        Gaps.gapXs4,
                         Text(
                           description!,
                           style: context.bodySmall(

@@ -106,7 +106,7 @@ class _Step3State extends State<Step3> {
                   l10n.diagnoseStepThreeTitle,
                   style: context.headline3(color: colors.onSurface),
                 ),
-                const SizedBox(height: 18),
+                Gaps.gapMd18,
                 QuestionField(
                   title: l10n.diagnoseOnsetQuestion,
                   options: onsetOptions,
@@ -114,7 +114,7 @@ class _Step3State extends State<Step3> {
                   onSelected: (value) => setState(() => _onset = value),
                 ),
                 if (_onset == 'gradual') ...[
-                  const SizedBox(height: 16),
+                  Gaps.gapMd16,
                   QuestionField(
                     title: l10n.diagnoseFirstNoticeQuestion,
                     child: Row(
@@ -129,7 +129,7 @@ class _Step3State extends State<Step3> {
                             ],
                           ),
                         ),
-                        const SizedBox(width: 10),
+                        Gaps.gapSm10,
                         Expanded(
                           flex: 3,
                           child: CommonDropDown<DiagnosisOption>(
@@ -142,21 +142,21 @@ class _Step3State extends State<Step3> {
                       ],
                     ),
                   ),
-                  const SizedBox(height: 16),
+                  Gaps.gapMd16,
                   QuestionField(
                     title: l10n.diagnoseRecentActivityQuestion,
                     options: yesNoOptions,
                     selectedValue: _recentActivityChange,
                     onSelected: (value) => setState(() => _recentActivityChange = value),
                   ),
-                  const SizedBox(height: 16),
+                  Gaps.gapMd16,
                   QuestionField(
                     title: l10n.diagnoseProgressionQuestion,
                     options: progressionOptions,
                     selectedValue: _progression,
                     onSelected: (value) => setState(() => _progression = value),
                   ),
-                  const SizedBox(height: 16),
+                  Gaps.gapMd16,
                   QuestionField(
                     title: l10n.diagnoseSimilarProblemsQuestion,
                     options: yesNoOptions,
@@ -164,7 +164,7 @@ class _Step3State extends State<Step3> {
                     onSelected: (value) => setState(() => _similarProblems = value),
                   ),
                 ] else ...[
-                  const SizedBox(height: 16),
+                  Gaps.gapMd16,
                   QuestionField(
                     title: l10n.diagnoseDateOfInjury,
                     child: CommonTextField(
@@ -178,7 +178,7 @@ class _Step3State extends State<Step3> {
                       ),
                     ),
                   ),
-                  const SizedBox(height: 16),
+                  Gaps.gapMd16,
                   QuestionField(
                     title: l10n.diagnoseHowHappened,
                     child: CommonDropDown<DiagnosisOption>(
@@ -189,21 +189,21 @@ class _Step3State extends State<Step3> {
                       onChanged: (option) => setState(() => _mechanism = option?.value),
                     ),
                   ),
-                  const SizedBox(height: 16),
+                  Gaps.gapMd16,
                   QuestionField(
                     title: l10n.diagnosePopQuestion,
                     options: yesNoOptions,
                     selectedValue: _pop,
                     onSelected: (value) => setState(() => _pop = value),
                   ),
-                  const SizedBox(height: 16),
+                  Gaps.gapMd16,
                   QuestionField(
                     title: l10n.diagnoseContinueActivityQuestion,
                     options: yesNoOptions,
                     selectedValue: _continuedActivity,
                     onSelected: (value) => setState(() => _continuedActivity = value),
                   ),
-                  const SizedBox(height: 16),
+                  Gaps.gapMd16,
                   QuestionField(
                     title: l10n.diagnoseSwellingQuestion,
                     options: yesNoOptions,
@@ -211,7 +211,7 @@ class _Step3State extends State<Step3> {
                     onSelected: (value) => setState(() => _swelling = value),
                   ),
                 ],
-                const SizedBox(height: 14),
+                Gaps.gapMd14,
                 Container(
                   padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
                   decoration: BoxDecoration(
@@ -231,7 +231,7 @@ class _Step3State extends State<Step3> {
                                 weight: FontWeight.w700,
                               ),
                             ),
-                            const SizedBox(height: 2),
+                            Gaps.gapXs2,
                             Text(
                               l10n.diagnoseStageSubacute,
                               style: context.bodySmall(color: colors.onSecondaryContainer),

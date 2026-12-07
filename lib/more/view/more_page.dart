@@ -79,7 +79,7 @@ class MorePage extends StatelessWidget {
             child: ListView.separated(
               padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 8),
               itemCount: menuItems.length,
-              separatorBuilder: (context, index) => const SizedBox(height: 22),
+              separatorBuilder: (context, index) => Gaps.gapLg22,
               itemBuilder: (context, index) {
                 final item = menuItems[index];
                 return MoreTab(

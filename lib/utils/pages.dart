@@ -24,6 +24,11 @@ enum Pages {
   editProfile,
   changePassword,
   legalInformation,
+  taskDetails,
+  assessmentsOverview,
+  milestoneAssessment,
+  taskOfAssessment,
+  assessmentHistory,
 }
 
 extension PagesExtension on Pages {

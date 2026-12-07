@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 import 'package:milestone/app/controller/controller.dart';
-import 'package:milestone/my_progress/widget/my_progress_card.dart';
+import 'package:milestone/my_progress/widgets/my_progress_card.dart';
 import 'package:milestone/utils/utils.dart';
 
 class MyProgressPage extends StatelessWidget {
@@ -24,35 +24,35 @@ class MyProgressPage extends StatelessWidget {
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
               Text(l10n.myProgress, style: context.headline1()),
-              const SizedBox(height: 24),
+              Gaps.gapLg24,
               ProgressStatistic(
                 icon: Icons.menu_book_outlined,
                 iconColor: colors.secondary,
                 label: l10n.progressActivePrograms,
                 count: 2,
               ),
-              const SizedBox(height: 16),
+              Gaps.gapMd16,
               ProgressStatistic(
                 icon: Icons.fitness_center,
                 iconColor: const Color(0xFF4A60B2),
                 label: l10n.progressExercisesDone,
                 count: 34,
               ),
-              const SizedBox(height: 16),
+              Gaps.gapMd16,
               ProgressStatistic(
                 icon: Icons.description,
                 iconColor: context.themeColors.warningColor,
                 label: l10n.progressAssessmentsCompleted,
                 count: 4,
               ),
-              const SizedBox(height: 16),
+              Gaps.gapMd16,
               ProgressStatistic(
                 icon: Icons.check_circle,
                 iconColor: context.themeColors.successColor,
                 label: l10n.progressCompletedPrograms,
                 count: 1,
               ),
-              const SizedBox(height: 18),
+              Gaps.gapMd18,
               Card(
                 margin: EdgeInsets.zero,
                 color: colors.surfaceContainer,
@@ -69,7 +69,7 @@ class MyProgressPage extends StatelessWidget {
                         l10n.progressProgramName,
                         style: context.bodyLarge(),
                       ),
-                      const SizedBox(height: 14),
+                      Gaps.gapMd14,
                       LinearProgressIndicator(
                         value: 0.4,
                         minHeight: 4,
@@ -79,7 +79,7 @@ class MyProgressPage extends StatelessWidget {
                         semanticsLabel: l10n.progressProgramName,
                         semanticsValue: percentage,
                       ),
-                      const SizedBox(height: 8),
+                      Gaps.gapSm8,
                       Row(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
@@ -89,11 +89,11 @@ class MyProgressPage extends StatelessWidget {
                               style: context.bodyDefault(color: colors.onSurfaceVariant),
                             ),
                           ),
-                          const SizedBox(width: 12),
+                          Gaps.gapMd12,
                           Text(percentage, style: context.bodyDefault()),
                         ],
                       ),
-                      const SizedBox(height: 12),
+                      Gaps.gapMd12,
                       Wrap(
                         spacing: 16,
                         runSpacing: 12,

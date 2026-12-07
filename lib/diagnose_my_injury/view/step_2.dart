@@ -97,7 +97,7 @@ class _Step2State extends State<Step2> {
                           l10n.diagnoseStepTwoTitle,
                           style: context.headline3(color: colors.onSurface),
                         ),
-                        const SizedBox(height: 12),
+                        Gaps.gapMd12,
                         Text(
                           l10n.diagnoseStepTwoDescription,
                           style: context.bodySmall(color: colors.onSurface),
@@ -106,7 +106,7 @@ class _Step2State extends State<Step2> {
                     ),
                   ),
                 ),
-                const SizedBox(height: 24),
+                Gaps.gapLg24,
                 QuestionField(
                   title: l10n.diagnoseBodyRegionLabel,
                   child: CommonDropDown<DiagnosisOption>(
@@ -117,14 +117,14 @@ class _Step2State extends State<Step2> {
                     onChanged: (option) => setState(() => _bodyRegion = option?.value),
                   ),
                 ),
-                const SizedBox(height: 16),
+                Gaps.gapMd16,
                 QuestionField(
                   title: l10n.diagnoseSideLabel,
                   options: sideOptions,
                   selectedValue: _side,
                   onSelected: (value) => setState(() => _side = value),
                 ),
-                const SizedBox(height: 16),
+                Gaps.gapMd16,
                 TextQuestionField(
                   controller: _locationController,
                   title: l10n.diagnoseSpecificLocationLabel,
@@ -132,21 +132,21 @@ class _Step2State extends State<Step2> {
                   // hintText: l10n.diagnoseSpecificLocationHint,
                   maxLength: 400,
                 ),
-                const SizedBox(height: 16),
+                Gaps.gapMd16,
                 TextQuestionField(
                   controller: _activityController,
                   title: l10n.diagnoseMainSportLabel,
                   description: l10n.diagnoseMainSportDescription,
                   hintText: l10n.diagnoseMainSportHint,
                 ),
-                const SizedBox(height: 16),
+                Gaps.gapMd16,
                 QuestionField(
                   title: l10n.diagnosePhysicalDemandsLabel,
                   options: demandOptions,
                   selectedValue: _physicalDemand,
                   onSelected: (value) => setState(() => _physicalDemand = value),
                 ),
-                const SizedBox(height: 16),
+                Gaps.gapMd16,
                 QuestionField(
                   title: l10n.diagnoseTrainingFrequencyLabel,
                   child: CommonDropDown<DiagnosisOption>(

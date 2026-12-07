@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:milestone/app/controller/app_text_styles.dart';
 import 'package:milestone/utils/extensions/context_extensions.dart';
+import 'package:milestone/utils/widgets/relative_gap.dart';
 
 class MoreTab extends StatelessWidget {
   const MoreTab({
@@ -39,7 +40,7 @@ class MoreTab extends StatelessWidget {
             child: Row(
               children: [
                 Icon(icon, color: iconColor, size: 28),
-                const SizedBox(width: 28),
+                Gaps.gapLg28,
                 Expanded(
                   child: subtitle == null
                       ? Text(

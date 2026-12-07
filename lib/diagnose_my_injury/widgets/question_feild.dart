@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:milestone/app/controller/controller.dart';
 import 'package:milestone/diagnose_my_injury/model/model.dart';
 import 'package:milestone/diagnose_my_injury/widgets/radio_group.dart';
+import 'package:milestone/utils/widgets/relative_gap.dart';
 
 class QuestionField extends StatelessWidget {
   const QuestionField({
@@ -30,7 +31,7 @@ class QuestionField extends StatelessWidget {
       children: [
         Text(title, style: context.bodyDefault(weight: FontWeight.w700)),
         if (description != null) ...[
-          const SizedBox(height: 2),
+          Gaps.gapXs2,
           Text(
             description!,
             style: context.bodySmall(
@@ -38,7 +39,7 @@ class QuestionField extends StatelessWidget {
             ),
           ),
         ],
-        SizedBox(height: spacing),
+        Gaps.fixed(spacing),
         if (options != null && onSelected != null)
           DiagnosisRadioGroup(
             options: options!,

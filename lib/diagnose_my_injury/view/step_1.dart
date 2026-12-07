@@ -55,7 +55,7 @@ class _Step1State extends State<Step1> {
                           l10n.diagnosePainRatingTitle,
                           style: context.headlineTitle(color: colors.onSurface),
                         ),
-                        const SizedBox(height: 20),
+                        Gaps.gapLg20,
                         Text(
                           l10n.diagnosePainRatingDescription,
                           style: context.bodyDefault(
@@ -67,7 +67,7 @@ class _Step1State extends State<Step1> {
                     ),
                   ),
                 ),
-                const SizedBox(height: 32),
+                Gaps.gapXl32,
                 QuestionField(
                   title: l10n.diagnoseSafetyScreen,
                   spacing: 18,
@@ -88,7 +88,7 @@ class _Step1State extends State<Step1> {
                             });
                           },
                         ),
-                        if (index < safetyItems.length - 1) const SizedBox(height: 10),
+                        if (index < safetyItems.length - 1) Gaps.gapSm10,
                       ],
                     ],
                   ),

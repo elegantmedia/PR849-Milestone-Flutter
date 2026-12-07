@@ -31,9 +31,9 @@ class ProgressStatistic extends StatelessWidget {
         child: Row(
           children: [
             Icon(icon, size: 26, color: iconColor),
-            const SizedBox(width: 18),
+            Gaps.gapMd18,
             Expanded(child: Text(label, style: context.bodyLarge())),
-            const SizedBox(width: 12),
+            Gaps.gapMd12,
             Text(
               MaterialLocalizations.of(context).formatDecimal(count),
               style: context.headline2(),

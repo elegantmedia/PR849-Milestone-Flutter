@@ -14,4 +14,6 @@ class AppImages {
   static const String logo = 'assets/logo/app_logo.svg';
   static const String introBackground = 'assets/svg/intro_image.svg';
   static const String emptyState = 'assets/svg/empty_state.svg';
+  static const String image1 = 'assets/png/image1.png';
+  static const String image2 = 'assets/png/image2.png';
 }

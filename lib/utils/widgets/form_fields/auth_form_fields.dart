@@ -332,7 +332,7 @@ class _PasswordStrengthIndicator extends StatelessWidget {
                 ),
               ),
             ),
-            const SizedBox(width: 4),
+            Gaps.gapXs4,
             Expanded(
               child: Container(
                 height: 4,
@@ -342,7 +342,7 @@ class _PasswordStrengthIndicator extends StatelessWidget {
                 ),
               ),
             ),
-            const SizedBox(width: 4),
+            Gaps.gapXs4,
             Expanded(
               child: Container(
                 height: 4,
@@ -354,7 +354,7 @@ class _PasswordStrengthIndicator extends StatelessWidget {
             ),
           ],
         ),
-        const SizedBox(height: 4),
+        Gaps.gapXs4,
         Text(
           text,
           style: context.bodySmall(color: colors.$2).medium,

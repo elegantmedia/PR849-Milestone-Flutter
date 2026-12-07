@@ -67,7 +67,7 @@ class _DiagnoseMyInjuryViewState extends State<DiagnoseMyInjuryView> {
                       backgroundColor: colors.outlineVariant,
                     ),
                   ),
-                  const SizedBox(height: 8),
+                  Gaps.gapSm8,
                   Text(
                     l10n.diagnoseStepProgress(_currentStep, _totalSteps),
                     style: context.bodyDefault(color: colors.primary),

@@ -4,6 +4,8 @@
 /// Update these values to match your app's data structure.
 library;
 
+import 'package:milestone/diagnose_my_injury/model/model.dart';
+
 // ─────────────────────────────────────────────────────
 // AUTH TEST DATA
 // ─────────────────────────────────────────────────────
@@ -78,4 +80,20 @@ const Map<String, dynamic> mockRegisterRequest = {
   'phone': '+1234567890',
   'device_id': 'test_device_123',
   'device_platform': 'iOS',
+};
+
+// ─────────────────────────────────────────────────────
+// DIAGNOSE MY INJURY TEST DATA
+// ─────────────────────────────────────────────────────
+
+const testDiagnosisOptions = [
+  DiagnosisOption('left', 'Left'),
+  DiagnosisOption('right', 'Right', description: 'Right side only'),
+  DiagnosisOption('both', 'Both'),
+];
+
+const testReviewAnswers = {
+  'Region': 'Knee',
+  'Location': '   ',
+  'Side': 'Left',
 };

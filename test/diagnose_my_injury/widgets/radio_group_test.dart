@@ -22,10 +22,7 @@ void main() {
         DiagnosisRadioGroup(options: testDiagnosisOptions, selectedValue: 'right', onSelected: (_) {}),
       );
 
-      final selected = tester
-          .widgetList<RadioButtonBox>(find.byType(RadioButtonBox))
-          .where((box) => box.isSelected)
-          .map((box) => box.label);
+      final selected = tester.widgetList<RadioButtonBox>(find.byType(RadioButtonBox)).where((box) => box.isSelected).map((box) => box.label);
 
       expect(selected, ['Right']);
     });

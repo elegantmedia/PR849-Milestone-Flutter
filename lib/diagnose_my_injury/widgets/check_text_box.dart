@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:milestone/app/controller/controller.dart';
 import 'package:milestone/utils/utils.dart';
 
@@ -47,7 +47,7 @@ class CheckTextBox extends StatelessWidget {
                       width: 2,
                     ),
                   ),
-                  child: value ? Icon(Icons.check, color: colors.onPrimary, size: 18,weight: 1800) : null,
+                  child: value ? Icon(Icons.check, color: colors.onPrimary, size: 18, weight: 1800) : null,
                 ),
                 Gaps.gapMd16,
                 Expanded(

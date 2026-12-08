@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:milestone/app/controller/controller.dart';
 import 'package:milestone/phase/view/phase_overview.dart';
 import 'package:milestone/phase/widgets/assessment_tile.dart';
@@ -24,7 +24,12 @@ class ProgramContent extends StatelessWidget {
     final l10n = context.l10n;
     final colors = context.colorScheme;
     final samplePhases = [
-      (title: l10n.phaseSampleWeekOne, subtitle: l10n.phaseCompleted, status: PhasePreviewStatus.completed, progress: 1.0),
+      (
+        title: phases.isEmpty ? l10n.phaseSampleWeekOne : phases.first.title,
+        subtitle: l10n.phaseCompleted,
+        status: PhasePreviewStatus.completed,
+        progress: 1.0,
+      ),
       (title: l10n.phaseSampleWeekTwo, subtitle: '', status: PhasePreviewStatus.inProgress, progress: 0.5),
       (title: l10n.programsPhaseTwo, subtitle: '', status: PhasePreviewStatus.locked, progress: 0.0),
       (title: l10n.programsPhaseThree, subtitle: '', status: PhasePreviewStatus.locked, progress: 0.0),

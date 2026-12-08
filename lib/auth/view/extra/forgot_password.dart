@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:milestone/app/app.dart';
 import 'package:milestone/auth/auth.dart';
 import 'package:milestone/utils/utils.dart';
@@ -38,21 +38,21 @@ class _ForgotPasswordState extends State<ForgotPassword> {
   /// Shows an adaptive dialog with an error message if the authentication fails.
   /// The error message is obtained from the [AuthState] object.
   /// The dialog is dismissed when the user taps the 'OK' button.
-   Future<void> onAuthStateChanged(AuthState state) async {
-  //   if (state is AuthForgotPasswordSubmitFailed && mounted) {
-  //     await CommonDialog.alert(
-  //       context,
-  //       title: context.l10n.requestFailed,
-  //       message: state.message,
-  //     );
-  //   } else if (state is AuthForgotPasswordSubmitSuccess) {
-  //     if (mounted) {
-  //       setState(() {
-  //         _isSubmitted = true;
-  //       });
-  //     }
-  //   }
-   }
+  Future<void> onAuthStateChanged(AuthState state) async {
+    //   if (state is AuthForgotPasswordSubmitFailed && mounted) {
+    //     await CommonDialog.alert(
+    //       context,
+    //       title: context.l10n.requestFailed,
+    //       message: state.message,
+    //     );
+    //   } else if (state is AuthForgotPasswordSubmitSuccess) {
+    //     if (mounted) {
+    //       setState(() {
+    //         _isSubmitted = true;
+    //       });
+    //     }
+    //   }
+  }
 
   @override
   void dispose() {
@@ -118,7 +118,6 @@ class _ForgotPasswordState extends State<ForgotPassword> {
                     key: _formKey,
                     child: ExtendedColumn(
                       children: [
-                      
                         const RelativeGap(mainAxisExtent: 0.05),
                         Text(
                           context.l10n.enterEmailReset,
@@ -131,7 +130,6 @@ class _ForgotPasswordState extends State<ForgotPassword> {
                           title: context.l10n.email,
                           autofillHints: const [AutofillHints.email],
                         ),
-                        
                         const Spacer(),
                         CommonButton.primary(
                           isLoading: snapshot.data is AuthLoading,

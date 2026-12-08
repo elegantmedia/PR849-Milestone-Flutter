@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:milestone/utils/utils.dart';
 
 /// Simplified widget extensions for common UI patterns

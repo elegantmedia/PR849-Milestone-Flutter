@@ -1,10 +1,10 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Defines standardized font sizes used throughout the application.
-/// 
+///
 /// This enum provides a consistent typography scale that ensures
 /// visual hierarchy and readability across all UI components.
-/// 
+///
 /// Example usage:
 /// ```dart
 /// Text(
@@ -21,22 +21,22 @@ enum FontSize {
 
   /// Extra extra large - 22px (typically for page titles)
   xxl,
-  
+
   /// Extra large - 20px (for section headers)
   xl,
-  
+
   /// Large - 18px (for sub-headers)
   lg,
-  
+
   /// Medium - 16px (default body text)
   md,
-  
+
   /// Small - 14px (secondary text, buttons)
   s,
-  
+
   /// Extra small - 12px (captions, hints)
   xs,
-  
+
   /// Extra extra small - 10px (micro text, badges)
   xxs,
 }
@@ -69,9 +69,9 @@ extension FontSizeExtension on FontSize {
 }
 
 /// Creates a [TextStyle] using the Platypi font family from Google Fonts.
-/// 
+///
 /// Platypi is used as the primary font for headings, buttons, and emphasis text.
-/// 
+///
 /// Example:
 /// ```dart
 /// Text(
@@ -81,7 +81,7 @@ extension FontSizeExtension on FontSize {
 ///   ),
 /// )
 /// ```
-/// 
+///
 /// Parameters:
 /// - [fontSize]: Required font size from [FontSize] enum
 /// - [color]: Text color, defaults to black
@@ -107,10 +107,10 @@ TextStyle platypi({
     );
 
 /// Creates a [TextStyle] using the Noto Sans font family from Google Fonts.
-/// 
+///
 /// Noto Sans is used as the secondary font for body text and form elements.
 /// It provides excellent readability for longer text passages.
-/// 
+///
 /// Example:
 /// ```dart
 /// Text(
@@ -120,7 +120,7 @@ TextStyle platypi({
 ///   ),
 /// )
 /// ```
-/// 
+///
 /// Parameters:
 /// - [fontSize]: Required font size from [FontSize] enum
 /// - [color]: Text color, defaults to black
@@ -150,7 +150,7 @@ TextStyle notoSans({
 // ============================================================================
 
 /// Text style for primary button labels (bold, 14px, Platypi).
-/// 
+///
 /// Example:
 /// ```dart
 /// ElevatedButton(
@@ -169,7 +169,7 @@ TextStyle buttonTertiary(Color color) => platypi(color: color, fontSize: FontSiz
 TextStyle formBody(Color color) => platypi(color: color, fontSize: FontSize.s);
 
 /// Text style for form field hints/placeholders (medium, 14px, Noto Sans).
-/// 
+///
 /// Example:
 /// ```dart
 /// TextField(
@@ -179,9 +179,8 @@ TextStyle formBody(Color color) => platypi(color: color, fontSize: FontSize.s);
 ///   ),
 /// )
 /// ```
-/// 
+///
 /// bottom navbar style
-
 
 TextStyle formHint(Color color) => notoSans(color: color, fontSize: FontSize.s, weight: FontWeight.w500);
 
@@ -205,10 +204,10 @@ TextStyle tabUnselected(Color color) => platypi(color: color, fontSize: FontSize
 // ============================================================================
 
 /// Extension on [BuildContext] that provides theme-aware text styles.
-/// 
+///
 /// These methods automatically use the app's color scheme and allow for
 /// easy customization while maintaining consistency.
-/// 
+///
 /// Example:
 /// ```dart
 /// Widget build(BuildContext context) {
@@ -223,7 +222,7 @@ extension TextStyleExtension on BuildContext {
   Color get _defaultColor => Theme.of(this).colorScheme.onSurface;
 
   /// Small body text style (12px, Platypi).
-  /// 
+  ///
   /// Example:
   /// ```dart
   /// Text('Last updated 2 mins ago', style: context.bodySmall())
@@ -237,7 +236,7 @@ extension TextStyleExtension on BuildContext {
       );
 
   /// Medium body text style (14px, Platypi).
-  /// 
+  ///
   /// Example:
   /// ```dart
   /// Text('This is a paragraph of text', style: context.bodyDefault())
@@ -251,7 +250,7 @@ extension TextStyleExtension on BuildContext {
       );
 
   /// Large body text style (16px, Noto Sans).
-  /// 
+  ///
   /// Example:
   /// ```dart
   /// Text('Important information here', style: context.bodyLarge())
@@ -265,9 +264,9 @@ extension TextStyleExtension on BuildContext {
       );
 
   /// Headline 1 - Largest heading (34px, bold, Platypi).
-  /// 
+  ///
   /// Used for page titles and primary headings.
-  /// 
+  ///
   /// Example:
   /// ```dart
   /// Text('Dashboard', style: context.())
@@ -281,7 +280,7 @@ extension TextStyleExtension on BuildContext {
       );
 
   /// Headline 2 - Section heading (18px, bold, Platypi).
-  /// 
+  ///
   /// Example:
   /// ```dart
   /// Text('Recent Activity', style: context.headline2())
@@ -319,7 +318,7 @@ extension TextStyleExtension on BuildContext {
       );
 
   /// Theme-aware button text style (14px, bold, Platypi).
-  /// 
+  ///
   /// Example:
   /// ```dart
   /// TextButton(
@@ -403,10 +402,10 @@ extension TextStyleExtension on BuildContext {
 // ============================================================================
 
 /// Extension that provides fluent API for modifying [TextStyle] properties.
-/// 
+///
 /// This allows for chainable modifications to text styles, making code
 /// more readable and expressive.
-/// 
+///
 /// Example:
 /// ```dart
 /// Text(
@@ -421,31 +420,31 @@ extension TextStyleExtension on BuildContext {
 extension TextStyleFluentExtension on TextStyle {
   /// Applies bold font weight (700).
   TextStyle get bold => copyWith(fontWeight: FontWeight.w700);
-  
+
   /// Applies semi-bold font weight (600).
   TextStyle get semiBold => copyWith(fontWeight: FontWeight.w600);
-  
+
   /// Applies medium font weight (500).
   TextStyle get medium => copyWith(fontWeight: FontWeight.w500);
-  
+
   /// Applies regular font weight (400).
   TextStyle get regular => copyWith(fontWeight: FontWeight.w400);
-  
+
   /// Applies light font weight (300).
   TextStyle get light => copyWith(fontWeight: FontWeight.w300);
-  
+
   /// Applies extra light font weight (200).
   TextStyle get extraLight => copyWith(fontWeight: FontWeight.w200);
 
   /// Applies italic font style.
   TextStyle get italic => copyWith(fontStyle: FontStyle.italic);
-  
+
   /// Sets the text color to [color].
   TextStyle setColor(Color color) => copyWith(color: color);
 
   /// Applies underline decoration.
   TextStyle get underline => copyWith(decoration: TextDecoration.underline);
-  
+
   /// Applies line-through (strikethrough) decoration.
   TextStyle get lineThrough => copyWith(decoration: TextDecoration.lineThrough);
 }

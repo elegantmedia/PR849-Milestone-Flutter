@@ -1,5 +1,5 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:milestone/diagnose_my_injury/view/step_1.dart';
 import 'package:milestone/diagnose_my_injury/widgets/check_text_box.dart';
 

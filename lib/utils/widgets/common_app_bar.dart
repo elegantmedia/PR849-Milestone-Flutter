@@ -1,5 +1,5 @@
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:milestone/app/controller/app_text_styles.dart';
 import 'package:milestone/utils/assets/images.dart';
 import 'package:milestone/utils/extensions/context_extensions.dart';
@@ -29,12 +29,10 @@ class CommonAppBar extends StatelessWidget implements PreferredSizeWidget {
   final VoidCallback? onBackPressed;
   final double toolbarHeight;
 
-    double get _androidTopPadding =>
-      defaultTargetPlatform == TargetPlatform.android ? 8.0 : 0.0;
+  double get _androidTopPadding => defaultTargetPlatform == TargetPlatform.android ? 8.0 : 0.0;
 
   @override
-    Size get preferredSize =>
-      Size.fromHeight(toolbarHeight + _androidTopPadding);
+  Size get preferredSize => Size.fromHeight(toolbarHeight + _androidTopPadding);
 
   void _handleBack(BuildContext context) {
     if (onBackPressed != null) {
@@ -74,25 +72,25 @@ class CommonAppBar extends StatelessWidget implements PreferredSizeWidget {
     if (!showBackButton) return null;
 
     return Padding(
-			padding: const EdgeInsets.only(left: 12),
-			child: SizedBox.square(
-      dimension: 32,
-      child: DecoratedBox(
-        decoration: BoxDecoration(
-          color: transparent ? colorScheme.surface.withValues(alpha: 0.4) : context.themeColors.darkBlueGrayColor,
-          shape: BoxShape.circle,
-          border: Border.all(color: context.themeColors.darkBorderColor, width: 1.5),
-        ),
-        child: IconButton(
-          onPressed: () => _handleBack(context),
-          tooltip: MaterialLocalizations.of(context).backButtonTooltip,
-          padding: EdgeInsets.zero,
-          constraints: const BoxConstraints.tightFor(width: 32, height: 32),
-          icon: Icon(Icons.chevron_left, size: 32, color: colorScheme.onSurface),
+      padding: const EdgeInsets.only(left: 12),
+      child: SizedBox.square(
+        dimension: 32,
+        child: DecoratedBox(
+          decoration: BoxDecoration(
+            color: transparent ? colorScheme.surface.withValues(alpha: 0.4) : context.themeColors.darkBlueGrayColor,
+            shape: BoxShape.circle,
+            border: Border.all(color: context.themeColors.darkBorderColor, width: 1.5),
+          ),
+          child: IconButton(
+            onPressed: () => _handleBack(context),
+            tooltip: MaterialLocalizations.of(context).backButtonTooltip,
+            padding: EdgeInsets.zero,
+            constraints: const BoxConstraints.tightFor(width: 32, height: 32),
+            icon: Icon(Icons.chevron_left, size: 32, color: colorScheme.onSurface),
+          ),
         ),
       ),
-    ),
-		);
+    );
   }
 
   @override

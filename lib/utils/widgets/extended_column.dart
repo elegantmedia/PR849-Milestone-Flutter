@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A widget that extends the functionality of the `Column` widget by providing additional features.
 /// It ensures that the content within the column is scrollable if it exceeds the available height.
@@ -58,11 +58,11 @@ class _ExtendedColumnState extends State<ExtendedColumn> {
               child: Padding(
                 padding: widget.padding,
                 child: Column(
-                mainAxisSize: MainAxisSize.min,
-                mainAxisAlignment: widget.mainAxisAlignment,
-                crossAxisAlignment: widget.crossAxisAlignment,
-                children: widget.children,
-              ),
+                  mainAxisSize: MainAxisSize.min,
+                  mainAxisAlignment: widget.mainAxisAlignment,
+                  crossAxisAlignment: widget.crossAxisAlignment,
+                  children: widget.children,
+                ),
               ),
             ),
           ),

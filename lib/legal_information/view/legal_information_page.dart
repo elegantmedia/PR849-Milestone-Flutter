@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:milestone/app/controller/app_text_styles.dart';
 import 'package:milestone/utils/utils.dart';
 
@@ -132,8 +132,7 @@ class LegalInformationPage extends StatelessWidget {
                               height: 1.5,
                             ),
                           ),
-                          if (i < displayParagraphs.length - 1)
-                            Gaps.gapLg20,
+                          if (i < displayParagraphs.length - 1) Gaps.gapLg20,
                         ],
                       ],
                     ),

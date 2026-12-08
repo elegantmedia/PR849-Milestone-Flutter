@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:milestone/app/controller/controller.dart';
 import 'package:milestone/programs/model/program_phase.dart';
 import 'package:milestone/programs/view/more_details_injury.dart';
@@ -62,7 +62,6 @@ class ViewPrograms extends StatelessWidget {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                       
                         Text(description, style: context.bodyDefault()),
                         Gaps.gapMd16,
                         Row(
@@ -75,15 +74,15 @@ class ViewPrograms extends StatelessWidget {
                         Gaps.gapLg24,
                         Text(l10n.programsHowItProgresses, style: context.bodyDefault(weight: FontWeight.w700)),
                         Gaps.gapMd12,
-                        // if (phases.isEmpty)
-                        //   Text(l10n.programsPhaseUnavailable, style: context.bodySmall(color: colors.onSurfaceVariant))
-                        // else ...[
-                          //Text(l10n.programsExamplePhases, style: context.bodySmall(color: colors.onSurfaceVariant)),
+                        if (phases.isEmpty)
+                          Text(l10n.programsPhaseUnavailable, style: context.bodySmall(color: colors.onSurfaceVariant))
+                        else ...[
+                          Text(l10n.programsExamplePhases, style: context.bodySmall(color: colors.onSurfaceVariant)),
                           Gaps.gapSm8,
                           for (var index = 0; index < phases.length; index++) ...[
                             PhaseCard(phase: phases[index], number: index + 1),
                             Gaps.gapSm8,
-                          //],
+                          ],
                         ],
                       ],
                     ),

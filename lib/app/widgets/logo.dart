@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:milestone/utils/utils.dart';
 
 /// A widget that displays the app logo.
@@ -19,7 +19,7 @@ class AppLogo extends StatelessWidget {
       child: const Hero(
         tag: 'app-logo',
         child: Material(
-          color: Colors.transparent, 
+          color: Colors.transparent,
           child: CommonAssetImage(assetPath: AppImages.logo),
         ),
       ),

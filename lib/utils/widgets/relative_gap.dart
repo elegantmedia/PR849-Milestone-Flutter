@@ -1,5 +1,5 @@
-import 'package:flutter/material.dart';
 import 'package:gap/gap.dart' as gap_pkg;
+import 'package:material_ui/material_ui.dart';
 import 'package:milestone/utils/utils.dart';
 
 /// A widget that represents a relative gap in the main axis of a layout.
@@ -22,7 +22,8 @@ import 'package:milestone/utils/utils.dart';
 /// ```
 class RelativeGap extends StatelessWidget {
   const RelativeGap({
-    required this.mainAxisExtent, super.key,
+    required this.mainAxisExtent,
+    super.key,
   });
 
   final double mainAxisExtent;
@@ -40,9 +41,9 @@ class RelativeGap extends StatelessWidget {
 ///
 /// The [mainAxisExtent] parameter specifies the extent of the gap along the main axis.
 /// The extent of the gap along the main axis.
-/// 
+///
 /// Example usage:
-/// 
+///
 /// ```dart
 ///   Column(
 ///    children: [
@@ -52,11 +53,12 @@ class RelativeGap extends StatelessWidget {
 ///    ],
 ///   )
 /// ```
-/// 
-/// 
+///
+///
 class FixedGap extends StatelessWidget {
   const FixedGap({
-    required this.mainAxisExtent, super.key,
+    required this.mainAxisExtent,
+    super.key,
   });
 
   final double mainAxisExtent;
@@ -86,6 +88,7 @@ class FixedGap extends StatelessWidget {
 /// ```
 class Gaps {
   Gaps._();
+
   /// 2px gap (extra small)
   static gap_pkg.Gap get gapXs2 => gap_pkg.Gap(AppSpacing.xs2);
 

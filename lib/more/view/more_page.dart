@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:milestone/app/controller/app_text_styles.dart';
 import 'package:milestone/legal_information/legal_information.dart';
 import 'package:milestone/more/more.dart';

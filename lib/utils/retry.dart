@@ -11,7 +11,7 @@ import 'dart:math' as math;
 // Create a hierarchy of exceptions for different retry failure scenarios
 
 /// Base class for retry strategies
-// ignore: one_member_abstracts
+// --ignore: one_member_abstracts
 abstract class RetryStrategy {
   Duration getDelay(int attempt);
 }

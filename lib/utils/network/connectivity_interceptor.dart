@@ -17,8 +17,10 @@ class ConnectivityInterceptor extends Interceptor {
     final connectivityService = GetIt.instance<ConnectivityService>();
 
     if (!connectivityService.isConnected) {
-      log('No internet connectivity. Rejecting request: ${options.path}',
-          name: 'ConnectivityInterceptor',);
+      log(
+        'No internet connectivity. Rejecting request: ${options.path}',
+        name: 'ConnectivityInterceptor',
+      );
       return handler.reject(
         DioException(
           requestOptions: options,

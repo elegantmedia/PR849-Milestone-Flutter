@@ -1,5 +1,4 @@
-
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:milestone/app/controller/controller.dart';
 import 'package:milestone/utils/utils.dart';
 
@@ -58,9 +57,9 @@ class ProgressCard extends StatelessWidget {
               Gaps.gapLg22,
               SizedBox(
                 width: double.infinity,
-                child:CommonButton.primary(
+                child: CommonButton.primary(
                   label: l10n.homeDiagnoseInjury,
-                  onPressed: (){},
+                  onPressed: () {},
                 ),
                 // child: ElevatedButton(
                 //   onPressed: () {},
@@ -73,7 +72,6 @@ class ProgressCard extends StatelessWidget {
                 //     l10n.homeDiagnoseInjury,
                 //     style: context.buttonPrimary(color: colors.onPrimary),
                 //   ),
-                
               ),
             ],
           ),
@@ -120,7 +118,7 @@ class ProgressCard extends StatelessWidget {
               width: double.infinity,
               child: CommonButton.primary(
                 label: nextSession,
-                onPressed: (){},
+                onPressed: () {},
               ),
             ),
           ],

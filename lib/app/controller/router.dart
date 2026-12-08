@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:milestone/app/app.dart';
 import 'package:milestone/assessment/view/all_assessment_overview.dart';
 import 'package:milestone/assessment/view/assessment_history.dart';
@@ -141,7 +141,6 @@ class AppRouter {
       ),
       taskDetailsRoute(_appStates.homePrefix),
       ...assessmentRoutes(_appStates.homePrefix),
-     
       StatefulShellRoute.indexedStack(
         builder: (context, state, statefulNavigationShell) => ShellController(navigationShell: statefulNavigationShell),
         branches: [

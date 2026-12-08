@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:milestone/app/controller/app_text_styles.dart';
 import 'package:milestone/utils/utils.dart';
 
@@ -175,7 +175,7 @@ class _PrimaryButton extends StatelessWidget {
         backgroundColor: backgroundColor,
         foregroundColor: foregroundColor,
         //textStyle: textStyle?.copyWith(fontWeight: FontWeight.w700),
-         textStyle: context.bodyDefault().bold,
+        textStyle: context.bodyDefault().bold,
       ).copyWith(
         minimumSize: (minimumSize != null || size == CommonButtonSize.small) ? WidgetStatePropertyAll(minimumSize ?? Size(_smallWidth, 48)) : null,
       ),

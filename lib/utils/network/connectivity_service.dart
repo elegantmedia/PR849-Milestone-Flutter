@@ -37,8 +37,10 @@ class ConnectivityService {
     _subscription = _connectivity.onConnectivityChanged.listen(
       (results) {
         _isConnectedCached = _isConnected(results);
-        log('Connectivity changed: $_isConnectedCached (results: $results)',
-            name: 'ConnectivityService',);
+        log(
+          'Connectivity changed: $_isConnectedCached (results: $results)',
+          name: 'ConnectivityService',
+        );
         _controller.add(_isConnectedCached);
       },
     );
@@ -49,12 +51,12 @@ class ConnectivityService {
   StreamSubscription<List<ConnectivityResult>>? _subscription;
 
   /// Holds the last known connectivity state.
-  /// 
+  ///
   /// This is used for synchronous "fail-fast" checks in network interceptors.
   bool _isConnectedCached = true;
 
   /// Returns the current cached connectivity status synchronously.
-  /// 
+  ///
   /// This is highly efficient for high-frequency checks (like per-API call)
   /// as it avoids asynchronous overhead.
   bool get isConnected => _isConnectedCached;

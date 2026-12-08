@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:milestone/app/controller/controller.dart';
 import 'package:milestone/utils/utils.dart';
 
@@ -9,9 +9,9 @@ class ProgressBarBox extends StatelessWidget {
     required this.onChanged,
     super.key,
   }) : assert(
-       value >= 0 && value <= 10,
-       'ProgressBarBox value must be between 0 and 10.',
-     );
+          value >= 0 && value <= 10,
+          'ProgressBarBox value must be between 0 and 10.',
+        );
 
   final String title;
   final double value;

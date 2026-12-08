@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:milestone/app/app.dart';
 import 'package:milestone/utils/utils.dart';
 
@@ -86,40 +86,40 @@ class _ConnectivityOverlayState extends State<ConnectivityOverlay> with TickerPr
                       child: Padding(
                         padding: EdgeInsets.symmetric(horizontal: 16.w, vertical: 12.h),
                         child: Row(
-                        children: [
-                          FaIcon(
-                            FontAwesomeIcons.wifi,
-                            size: 16.sp,
-                            color: Theme.of(context).colorScheme.onErrorContainer,
-                          ),
-                          Gaps.gapSm8,
-                          Expanded(
-                            child: Text(
-                              context.l10n.noInternetConnection,
-                              style: Theme.of(context).textTheme.titleSmall?.copyWith(
-                                    color: Theme.of(context).colorScheme.onErrorContainer,
-                                    fontWeight: FontWeight.bold,
-                                  ),
+                          children: [
+                            FaIcon(
+                              FontAwesomeIcons.wifi,
+                              size: 16.sp,
+                              color: Theme.of(context).colorScheme.onErrorContainer,
                             ),
-                          ),
-                          TextButton(
-                            onPressed: _settings.openSettings,
-                            style: TextButton.styleFrom(
-                              padding: EdgeInsets.symmetric(horizontal: 8.w),
-                              minimumSize: Size.zero,
-                              tapTargetSize: MaterialTapTargetSize.shrinkWrap,
-                            ),
-                            child: Text(
-                              context.l10n.goToSettings,
-                              style: TextStyle(
-                                color: Theme.of(context).colorScheme.onErrorContainer,
-                                fontWeight: FontWeight.bold,
-                                fontSize: 14.sp,
+                            Gaps.gapSm8,
+                            Expanded(
+                              child: Text(
+                                context.l10n.noInternetConnection,
+                                style: Theme.of(context).textTheme.titleSmall?.copyWith(
+                                      color: Theme.of(context).colorScheme.onErrorContainer,
+                                      fontWeight: FontWeight.bold,
+                                    ),
                               ),
                             ),
-                          ),
-                        ],
-                      ),
+                            TextButton(
+                              onPressed: _settings.openSettings,
+                              style: TextButton.styleFrom(
+                                padding: EdgeInsets.symmetric(horizontal: 8.w),
+                                minimumSize: Size.zero,
+                                tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+                              ),
+                              child: Text(
+                                context.l10n.goToSettings,
+                                style: TextStyle(
+                                  color: Theme.of(context).colorScheme.onErrorContainer,
+                                  fontWeight: FontWeight.bold,
+                                  fontSize: 14.sp,
+                                ),
+                              ),
+                            ),
+                          ],
+                        ),
                       ),
                     ),
                   );

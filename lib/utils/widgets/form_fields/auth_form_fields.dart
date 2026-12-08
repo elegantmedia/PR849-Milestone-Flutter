@@ -1,6 +1,6 @@
 import 'package:check_disposable_email/check_disposable_email.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:milestone/app/app.dart';
 import 'package:milestone/utils/utils.dart' hide Disposable;
 

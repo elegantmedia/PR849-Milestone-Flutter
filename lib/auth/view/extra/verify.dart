@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:milestone/app/app.dart';
 import 'package:milestone/auth/auth.dart';
 import 'package:milestone/utils/utils.dart';
@@ -123,7 +123,7 @@ class _CodeVerificationPageState extends State<CodeVerificationPage> {
                   style: context.bodyLarge(),
                 ),
                 Gaps.gapXxl48,
-                
+
                 SizedBox(
                   width: double.infinity,
                   child: Pinput(
@@ -132,7 +132,7 @@ class _CodeVerificationPageState extends State<CodeVerificationPage> {
                     defaultPinTheme: defaultPinTheme,
                     focusedPinTheme: focusedPinTheme,
                     submittedPinTheme: submittedPinTheme,
-                    followingPinTheme: followingPinTheme,                   
+                    followingPinTheme: followingPinTheme,
                   ),
                 ),
                 //Gaps.gapXxl48,
@@ -156,7 +156,7 @@ class _CodeVerificationPageState extends State<CodeVerificationPage> {
                   onPressed: _authService.resendVerificationCode,
                   label: context.l10n.resendCode,
                 ),
-                
+
                 const RelativeGap(mainAxisExtent: 0.02),
               ],
             ),

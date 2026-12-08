@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:milestone/utils/utils.dart';
 
 class EditProfilePage extends StatefulWidget {
@@ -37,11 +37,12 @@ class _EditProfilePageState extends State<EditProfilePage> {
   void _saveChanges() {
     if (!_formKey.currentState!.validate()) return;
 
-    Navigator.of(context).pop((
-      firstName: _firstNameController.text.trim(),
-      lastName: _lastNameController.text.trim(),
-    ),);
-
+    Navigator.of(context).pop(
+      (
+        firstName: _firstNameController.text.trim(),
+        lastName: _lastNameController.text.trim(),
+      ),
+    );
   }
 
   @override

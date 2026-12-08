@@ -1,9 +1,8 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:milestone/app/app.dart';
-
 import 'package:milestone/auth/auth.dart';
 import 'package:milestone/utils/utils.dart';
 
@@ -54,7 +53,7 @@ class _SignInPageState extends State<SignInPage> {
       );
     } else if (state is AuthSuccess && mounted) {
       TextInput.finishAutofillContext();
-     // Pages.home.go(context);
+      // Pages.home.go(context);
     }
   }
 

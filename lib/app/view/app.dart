@@ -2,8 +2,8 @@ import 'dart:async';
 import 'dart:convert';
 import 'dart:developer';
 
-import 'package:flutter/material.dart';
 import 'package:hive/hive.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:milestone/app/app.dart';
 import 'package:milestone/auth/auth.dart';
 import 'package:milestone/profile/profile.dart';
@@ -45,7 +45,7 @@ class _MilestoneAppState extends State<MilestoneApp> {
     /// Otherwise, it sets the system UI overlay style to the default.
     _themeServiceProvider.addListener(() {
       if (_themeServiceProvider.themeMode == ThemeMode.dark) {
-        ThemeServiceProvider.setSystemUIOverlayStyle(isDark: true);
+        ThemeServiceProvider.setSystemUIOverlayStyle();
       } else {
         ThemeServiceProvider.setSystemUIOverlayStyle();
       }
@@ -85,15 +85,14 @@ class _MilestoneAppState extends State<MilestoneApp> {
         Provider(create: (_) => GetIt.instance<AppSettings>()),
         ChangeNotifierProvider(create: (_) => GetIt.instance<ThemeServiceProvider>()),
         ChangeNotifierProvider(create: (_) => GetIt.instance<AppStates>()),
-
       ],
       child: Builder(
         builder: (context) {
           return ScreenUtilInit(
-          designSize: const Size(375, 812),
-          minTextAdapt: true,
-          splitScreenMode: true,
-            child: MaterialApp.router(                        
+            designSize: const Size(375, 812),
+            minTextAdapt: true,
+            splitScreenMode: true,
+            child: MaterialApp.router(
               onGenerateTitle: (context) => context.l10n.appName,
               theme: context.watch<ThemeServiceProvider>().lightTheme,
               darkTheme: context.watch<ThemeServiceProvider>().darkTheme,
@@ -103,11 +102,11 @@ class _MilestoneAppState extends State<MilestoneApp> {
               supportedLocales: AppLocalizations.supportedLocales,
               routerConfig: GetIt.instance<AppRouter>().goRouter,
               builder: (context, child) => SafeArea(
-              left: false,
-              top: false,
-              right: false,
-              child: OverlayUtility(child: child),
-            ),
+                left: false,
+                top: false,
+                right: false,
+                child: OverlayUtility(child: child),
+              ),
             ),
           );
         },

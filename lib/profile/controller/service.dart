@@ -1,7 +1,8 @@
 import 'dart:async';
+
 import 'package:flutter/foundation.dart';
-import 'package:rxdart/rxdart.dart';
 import 'package:milestone/profile/profile.dart';
+import 'package:rxdart/rxdart.dart';
 
 /// A service class that extends [ProfileRepository].
 ///
@@ -29,7 +30,7 @@ class UserProfileService extends ProfileRepository with ChangeNotifier {
   UserProfile? get userProfile => _userProfile;
 
   /// Sets the user profile and notifies listeners of the change.
-  /// 
+  ///
   /// This setter updates the private [_userProfile] field and triggers a rebuild
   /// of any widgets that are listening to this service.
   ///

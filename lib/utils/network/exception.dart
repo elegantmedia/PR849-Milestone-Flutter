@@ -51,8 +51,9 @@ T onError<T>(Exception e) {
 
       if (isNetworkError) {
         throw ApiError(
-            message: 'Network error. Please check your internet connection.',
-            statusCode: 0,);
+          message: 'Network error. Please check your internet connection.',
+          statusCode: 0,
+        );
       }
       if (e.response?.data is Map<String, dynamic>) {
         throw ApiError.fromJson(e.response?.data as Map<String, dynamic>, statusCode: e.response?.statusCode ?? 0);

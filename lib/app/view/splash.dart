@@ -1,8 +1,8 @@
 import 'dart:async';
 import 'dart:developer';
 
-import 'package:flutter/material.dart';
 import 'package:flutter_native_splash/flutter_native_splash.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:milestone/app/app.dart';
 import 'package:milestone/auth/auth.dart';
 import 'package:milestone/utils/utils.dart';
@@ -27,7 +27,7 @@ class _SplashPageState extends State<SplashPage> {
   /// attempting session refresh, and handling errors gracefully.
   Future<void> init() async {
     FlutterNativeSplash.remove();
-    // TODO(ishanga): Remove the delay after actual API calls are implemented.
+    // --TODO(ishanga): Remove the delay after actual API calls are implemented.
     // This is just to simulate a loading state.
     await Future.delayed(const Duration(seconds: 2), () {});
     await GetIt.instance<AppStates>().onAppStart();

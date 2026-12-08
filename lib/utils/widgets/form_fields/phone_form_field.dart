@@ -1,6 +1,9 @@
 import 'package:country_picker/country_picker.dart';
-import 'package:flutter/material.dart';
+// country_picker still expects the legacy Material InputDecoration.
+// ignore: deprecated_member_use
+import 'package:flutter/material.dart' as legacy show InputDecoration, UnderlineInputBorder;
 import 'package:flutter/services.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:milestone/app/app.dart';
 import 'package:milestone/utils/utils.dart';
 
@@ -180,7 +183,7 @@ class _PhoneFormFieldState extends State<PhoneFormField> {
         searchTextStyle: context.bodyDefault(
           color: colorScheme.onSurface,
         ),
-        inputDecoration: InputDecoration(
+        inputDecoration: legacy.InputDecoration(
           hintText: context.l10n.searchCountry,
           hintStyle: context.bodyDefault(
             color: colorScheme.onSurface.withValues(alpha: 0.5),
@@ -189,10 +192,10 @@ class _PhoneFormFieldState extends State<PhoneFormField> {
             Icons.search,
             color: colorScheme.onSurface.withValues(alpha: 0.5),
           ),
-          enabledBorder: UnderlineInputBorder(
+          enabledBorder: legacy.UnderlineInputBorder(
             borderSide: BorderSide(color: colorScheme.outline),
           ),
-          focusedBorder: UnderlineInputBorder(
+          focusedBorder: legacy.UnderlineInputBorder(
             borderSide: BorderSide(color: colorScheme.primary),
           ),
         ),
@@ -306,9 +309,7 @@ class _PhoneFormFieldState extends State<PhoneFormField> {
                   child: Text(
                     _countryCode,
                     style: context.bodyLarge(
-                      color: widget.enabled 
-                        ? colorScheme.onSurface 
-                        : colorScheme.onSurface.withValues(alpha: 0.38),
+                      color: widget.enabled ? colorScheme.onSurface : colorScheme.onSurface.withValues(alpha: 0.38),
                     ),
                     overflow: TextOverflow.ellipsis,
                   ),

@@ -1,6 +1,6 @@
 import 'package:check_disposable_email/check_disposable_email.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:milestone/app/app.dart';
 import 'package:milestone/utils/utils.dart' hide Disposable;
 
@@ -285,7 +285,7 @@ class _PasswordFormFieldState extends State<_PasswordFormField> {
           suffixIcon: IconButton(
             icon: Icon(
               _isVisible ? Icons.visibility : Icons.visibility_off,
-              color: colorScheme.primary,
+              color: colorScheme.secondary,
             ),
             onPressed: _toggleVisibility,
           ),
@@ -332,7 +332,7 @@ class _PasswordStrengthIndicator extends StatelessWidget {
                 ),
               ),
             ),
-            const SizedBox(width: 4),
+            Gaps.gapXs4,
             Expanded(
               child: Container(
                 height: 4,
@@ -342,7 +342,7 @@ class _PasswordStrengthIndicator extends StatelessWidget {
                 ),
               ),
             ),
-            const SizedBox(width: 4),
+            Gaps.gapXs4,
             Expanded(
               child: Container(
                 height: 4,
@@ -354,7 +354,7 @@ class _PasswordStrengthIndicator extends StatelessWidget {
             ),
           ],
         ),
-        const SizedBox(height: 4),
+        Gaps.gapXs4,
         Text(
           text,
           style: context.bodySmall(color: colors.$2).medium,

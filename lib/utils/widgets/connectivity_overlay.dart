@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:milestone/app/app.dart';
 import 'package:milestone/utils/utils.dart';
 
@@ -66,7 +66,6 @@ class _ConnectivityOverlayState extends State<ConnectivityOverlay> with TickerPr
         return Stack(
           children: [
             widget.child,
-
             Positioned(
               left: 16.w,
               right: 16.w,

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:milestone/utils/utils.dart';
 
 /// Simplified widget extensions for common UI patterns
@@ -80,7 +80,6 @@ extension WidgetExtensions on Widget {
   Widget get marginAll16 => margin(AppSpacing.allMd16);
   Widget get marginAll24 => margin(AppSpacing.allLg24);
   Widget get marginAll32 => margin(AppSpacing.allXl32);
-
 
   // ═══════════════════════════════════════════════════════════════
   // BOX DECORATION

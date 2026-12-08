@@ -1,12 +1,12 @@
 import 'dart:async';
 import 'dart:convert';
 
-import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_dotenv/flutter_dotenv.dart';
 import 'package:flutter_native_splash/flutter_native_splash.dart';
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 import 'package:hive_flutter/hive_flutter.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:milestone/app/app.dart';
 import 'package:milestone/auth/auth.dart';
 import 'package:milestone/more/more.dart';
@@ -32,13 +32,13 @@ Future<void> bootstrap(FutureOr<Widget> Function() builder, {required AppEnviron
   final widgetsBinding = WidgetsFlutterBinding.ensureInitialized();
   FlutterNativeSplash.preserve(widgetsBinding: widgetsBinding);
   await SystemChrome.setPreferredOrientations([DeviceOrientation.portraitUp]);
-  
+
   // Load environment-specific configuration
   await loadEnvFile(environment);
-  
+
   // Initialize Hive with encryption
   await hiveInit();
-  
+
   await setup(environment: environment);
   runApp(await builder());
 }
@@ -67,7 +67,7 @@ Future<void> setup({required AppEnvironment environment}) async {
     ..registerSingletonWithDependencies(AppRouter.new, dependsOn: [AppStates])
     ..registerSingletonAsync<ThemeServiceProvider>(() async {
       await Hive.openBox<bool>('themeMode');
-      final isDark = Hive.box<bool>('themeMode').get('isDark') ?? false;
+      final isDark = Hive.box<bool>('themeMode').get('isDark') ?? true;
       ThemeServiceProvider.setSystemUIOverlayStyle(isDark: isDark);
       return ThemeServiceProvider(isDark: isDark);
     })
@@ -82,18 +82,18 @@ Future<void> setup({required AppEnvironment environment}) async {
 /// Returns a Future that completes when the initialization is done.
 Future<void> hiveInit() async {
   await Hive.initFlutter();
-  
+
   // Set up encryption for sensitive data
   const secureStorage = FlutterSecureStorage();
   var encryptionKey = await secureStorage.read(key: 'hive_encryption_key');
-  
+
   if (encryptionKey == null) {
     // Generate a new encryption key
     final key = Hive.generateSecureKey();
     encryptionKey = base64UrlEncode(key);
     await secureStorage.write(key: 'hive_encryption_key', value: encryptionKey);
   }
-  
+
   // Store the encryption key globally for use when opening boxes
   final encryptionKeyBytes = base64Url.decode(encryptionKey);
   _encryptionCipher = HiveAesCipher(encryptionKeyBytes);
@@ -109,6 +109,6 @@ Future<void> loadEnvFile(AppEnvironment environment) async {
     AppEnvironment.production => 'env/.env.production',
     AppEnvironment.staging => 'env/.env.staging',
   };
-  
+
   await dotenv.load(fileName: envFile);
 }

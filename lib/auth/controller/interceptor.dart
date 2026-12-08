@@ -19,7 +19,7 @@ class AuthInterceptor extends Interceptor {
   };
 
   /// Checks if the given path should skip token injection
-  /// 
+  ///
   /// Uses exact path matching to prevent security vulnerabilities.
   /// Example: "/malicious/login" will NOT match "/login"
   bool _isPublicEndpoint(String path) {

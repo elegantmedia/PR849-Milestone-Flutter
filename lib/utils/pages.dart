@@ -1,5 +1,5 @@
-import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:recase/recase.dart';
 
 enum Pages {
@@ -14,11 +14,21 @@ enum Pages {
   tutorials,
 
   home,
+  diagnoseMyInjury,
   chat,
   explore,
   more,
+  contactUs,
   settings,
   profile,
+  editProfile,
+  changePassword,
+  legalInformation,
+  taskDetails,
+  assessmentsOverview,
+  milestoneAssessment,
+  taskOfAssessment,
+  assessmentHistory,
 }
 
 extension PagesExtension on Pages {
@@ -44,7 +54,12 @@ extension PagesExtension on Pages {
     return ReCase(name.toLowerCase()).constantCase;
   }
 
-  void go(BuildContext context, {Map<String, String> params = const <String, String>{}, Map<String, dynamic> queryParams = const <String, dynamic>{}, Object? extra}) {
+  void go(
+    BuildContext context, {
+    Map<String, String> params = const <String, String>{},
+    Map<String, dynamic> queryParams = const <String, dynamic>{},
+    Object? extra,
+  }) {
     GoRouter.of(context).goNamed(toPathName(), pathParameters: params, queryParameters: queryParams, extra: extra);
   }
 

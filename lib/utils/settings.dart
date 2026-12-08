@@ -44,10 +44,12 @@ class AppSettings {
         Uri.parse('package:com.android.settings');
         // wireless_settings is the standard action for network screens
         const action = 'android.settings.WIRELESS_SETTINGS';
-        await launchUrl(Uri(
-          scheme: 'intent',
-          path: '#Intent;action=$action;end',
-        ),);
+        await launchUrl(
+          Uri(
+            scheme: 'intent',
+            path: '#Intent;action=$action;end',
+          ),
+        );
       } else if (Platform.isIOS) {
         final url = Uri.parse('app-settings:');
         if (await canLaunchUrl(url)) {
@@ -74,7 +76,6 @@ class AppSettings {
 
   /// `Add more settings if needed below`
   /// `follow the above pattern for environment-specific values if necessary`
-  
 
   final _countryCodes = const AppSettingValue<List<String>>(
     developmentValue: ['+61', '+94'],

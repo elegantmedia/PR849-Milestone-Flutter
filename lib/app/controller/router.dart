@@ -1,9 +1,21 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:milestone/app/app.dart';
+import 'package:milestone/assessment/view/all_assessment_overview.dart';
+import 'package:milestone/assessment/view/assessment_history.dart';
+import 'package:milestone/assessment/view/assessments_overview.dart';
+import 'package:milestone/assessment/view/task_of_assessment.dart';
+import 'package:milestone/assessment/widgets/assessment_history_card.dart';
 import 'package:milestone/auth/auth.dart';
+import 'package:milestone/change_password/view/change_password.dart';
+import 'package:milestone/contact_us/contact_us.dart';
+import 'package:milestone/diagnose_my_injury/diagnose_my_injury.dart';
 import 'package:milestone/home/home.dart';
+import 'package:milestone/legal_information/legal_information.dart';
 import 'package:milestone/more/more.dart';
+import 'package:milestone/my_progress/my_progress.dart';
+import 'package:milestone/phase/view/task_details.dart';
 import 'package:milestone/profile/profile.dart';
+import 'package:milestone/programs/view/view.dart';
 import 'package:milestone/utils/utils.dart';
 
 final GlobalKey<NavigatorState> _rootNavigatorKey = GlobalKey<NavigatorState>();
@@ -21,6 +33,56 @@ class AppRouter {
   final AppStates _appStates = GetIt.instance<AppStates>();
 
   GoRouter get goRouter => _goRouter;
+
+  static GoRoute taskDetailsRoute(String homePrefix) => GoRoute(
+        path: Pages.taskDetails.toPath(pathPrefix: homePrefix, pathParam: 'title'),
+        name: Pages.taskDetails.toPathName(),
+        pageBuilder: (context, state) => MaterialPage(
+          key: state.pageKey,
+          child: TaskDetails(title: state.pathParameters['title']!),
+        ),
+      );
+
+  static List<GoRoute> assessmentRoutes(String homePrefix) => [
+        GoRoute(
+          path: Pages.assessmentHistory.toPath(pathPrefix: homePrefix),
+          name: Pages.assessmentHistory.toPathName(),
+          pageBuilder: (context, state) => MaterialPage(
+            key: state.pageKey,
+            child: AssessmentHistory(
+              entries: switch (state.extra) {
+                null => const <AssessmentHistoryEntry>[],
+                final List<AssessmentHistoryEntry> entries => entries,
+                _ => throw ArgumentError('Assessment history requires a list of AssessmentHistoryEntry.'),
+              },
+            ),
+          ),
+        ),
+        GoRoute(
+          path: Pages.taskOfAssessment.toPath(pathPrefix: homePrefix, pathParam: 'title'),
+          name: Pages.taskOfAssessment.toPathName(),
+          pageBuilder: (context, state) => MaterialPage(
+            key: state.pageKey,
+            child: TaskOfAssessment(title: state.pathParameters['title']!),
+          ),
+        ),
+        GoRoute(
+          path: Pages.assessmentsOverview.toPath(pathPrefix: homePrefix),
+          name: Pages.assessmentsOverview.toPathName(),
+          pageBuilder: (context, state) => MaterialPage(
+            key: state.pageKey,
+            child: const AllAssessmentOverview(),
+          ),
+        ),
+        GoRoute(
+          path: Pages.milestoneAssessment.toPath(pathPrefix: homePrefix, pathParam: 'number'),
+          name: Pages.milestoneAssessment.toPathName(),
+          pageBuilder: (context, state) => MaterialPage(
+            key: state.pageKey,
+            child: AssessmentsOverview(milestoneNumber: int.parse(state.pathParameters['number']!)),
+          ),
+        ),
+      ];
 
   late final GoRouter _goRouter = GoRouter(
     refreshListenable: _appStates,
@@ -77,27 +139,8 @@ class AppRouter {
           child: const CodeVerificationPage(),
         ),
       ),
-      GoRoute(
-        path: Pages.tutorials.toPath(),
-        name: Pages.tutorials.toPathName(),
-        pageBuilder: (context, state) => MaterialPage(
-          key: state.pageKey,
-          child: const TutorialPage(),
-        ),
-      ),
-      GoRoute(
-        path: Pages.completeAccount.toPath(),
-        name: Pages.completeAccount.toPathName(),
-        pageBuilder: (context, state) => MaterialPage(
-          key: state.pageKey,
-          child: ChangeNotifierProvider(
-            create: (context) => ProfileCompleteController(
-              currentProfile: GetIt.instance<UserProfileService>().userProfile,
-            ),
-            child: const CompleteProfileFlow(),
-          ),
-        ),
-      ),
+      taskDetailsRoute(_appStates.homePrefix),
+      ...assessmentRoutes(_appStates.homePrefix),
       StatefulShellRoute.indexedStack(
         builder: (context, state, statefulNavigationShell) => ShellController(navigationShell: statefulNavigationShell),
         branches: [
@@ -110,6 +153,16 @@ class AppRouter {
                   key: state.pageKey,
                   child: const HomePage(),
                 ),
+                routes: [
+                  GoRoute(
+                    path: Pages.diagnoseMyInjury.toPath(isSubRoute: true),
+                    name: Pages.diagnoseMyInjury.toPathName(),
+                    pageBuilder: (context, state) => MaterialPage(
+                      key: state.pageKey,
+                      child: const DiagnoseMyInjuryView(),
+                    ),
+                  ),
+                ],
               ),
             ],
           ),
@@ -120,14 +173,7 @@ class AppRouter {
                 name: Pages.chat.toPathName(),
                 pageBuilder: (context, state) => NoTransitionPage(
                   key: state.pageKey,
-                  child: Scaffold(
-                    appBar: AppBar(
-                      title: const Text('Chat'),
-                    ),
-                    body: const Center(
-                      child: Text('Chat Page'),
-                    ),
-                  ),
+                  child: const ProgramsPage(),
                 ),
               ),
             ],
@@ -139,14 +185,7 @@ class AppRouter {
                 name: Pages.explore.toPathName(),
                 pageBuilder: (context, state) => NoTransitionPage(
                   key: state.pageKey,
-                  child: Scaffold(
-                    appBar: AppBar(
-                      title: const Text('Explore'),
-                    ),
-                    body: const Center(
-                      child: Text('Explore Page'),
-                    ),
-                  ),
+                  child: const MyProgressPage(),
                 ),
               ),
             ],
@@ -169,6 +208,42 @@ class AppRouter {
                       key: state.pageKey,
                       child: const MyProfilePage(),
                     ),
+                    routes: [
+                      GoRoute(
+                        path: Pages.changePassword.toPath(isSubRoute: true),
+                        name: Pages.changePassword.toPathName(),
+                        parentNavigatorKey: _rootNavigatorKey,
+                        pageBuilder: (context, state) => MaterialPage(
+                          key: state.pageKey,
+                          child: const ChangePasswordPage(),
+                        ),
+                      ),
+                      GoRoute(
+                        path: Pages.editProfile.toPath(isSubRoute: true),
+                        name: Pages.editProfile.toPathName(),
+                        parentNavigatorKey: _rootNavigatorKey,
+                        pageBuilder: (context, state) {
+                          final profile = GetIt.instance<UserProfileService>().userProfile;
+
+                          return MaterialPage(
+                            key: state.pageKey,
+                            child: EditProfilePage(
+                              firstName: profile?.firstName ?? '',
+                              lastName: profile?.lastName ?? '',
+                            ),
+                          );
+                        },
+                      ),
+                    ],
+                  ),
+                  GoRoute(
+                    path: Pages.contactUs.toPath(isSubRoute: true),
+                    name: Pages.contactUs.toPathName(),
+                    parentNavigatorKey: _rootNavigatorKey,
+                    pageBuilder: (context, state) => MaterialPage(
+                      key: state.pageKey,
+                      child: const ContactUsView(),
+                    ),
                   ),
                   GoRoute(
                     path: Pages.settings.toPath(isSubRoute: true),
@@ -178,6 +253,18 @@ class AppRouter {
                       key: state.pageKey,
                       child: const SettingsPage(),
                     ),
+                  ),
+                  GoRoute(
+                    path: Pages.legalInformation.toPath(isSubRoute: true),
+                    name: Pages.legalInformation.toPathName(),
+                    parentNavigatorKey: _rootNavigatorKey,
+                    pageBuilder: (context, state) {
+                      final key = state.uri.queryParameters['key'] ?? (state.extra as String?) ?? LegalKeys.termsAndConditions;
+                      return MaterialPage(
+                        key: state.pageKey,
+                        child: LegalInformationPage(legalKey: key),
+                      );
+                    },
                   ),
                 ],
               ),

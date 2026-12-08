@@ -1,2 +1,2 @@
-export './complete/complete.dart';
-export './profile.dart';
+export 'edit_profile.dart';
+export 'profile.dart';

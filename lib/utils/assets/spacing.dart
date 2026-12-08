@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:milestone/utils/utils.dart';
 
 /// Application spacing constants for consistent padding and margins.
@@ -8,21 +8,37 @@ import 'package:milestone/utils/utils.dart';
 /// because scaling depends on runtime screen metrics.
 class AppSpacing {
   // Base (unscaled) numeric values
+  static const double _xs2 = 2;
   static const double _xs4 = 4;
+  static const double _sm6 = 6;
   static const double _sm8 = 8;
+  static const double _sm10 = 10;
   static const double _md12 = 12;
+  static const double _md14 = 14;
   static const double _md16 = 16;
+  static const double _md18 = 18;
+  static const double _lg20 = 20;
+  static const double _lg22 = 22;
   static const double _lg24 = 24;
+  static const double _lg28 = 28;
   static const double _xl32 = 32;
   static const double _xl40 = 40;
   static const double _xxl48 = 48;
 
   // Scaled spacing (vertical-oriented by default)
+  static double get xs2 => _xs2.h;
   static double get xs4 => _xs4.h;
+  static double get sm6 => _sm6.h;
   static double get sm8 => _sm8.h;
+  static double get sm10 => _sm10.h;
   static double get md12 => _md12.h;
+  static double get md14 => _md14.h;
   static double get md16 => _md16.h;
+  static double get md18 => _md18.h;
+  static double get lg20 => _lg20.h;
+  static double get lg22 => _lg22.h;
   static double get lg24 => _lg24.h;
+  static double get lg28 => _lg28.h;
   static double get xl32 => _xl32.h;
   static double get xl40 => _xl40.h;
   static double get xxl48 => _xxl48.h;

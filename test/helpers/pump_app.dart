@@ -1,13 +1,14 @@
-import 'package:flutter/material.dart';
-import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:cupertino_ui/cupertino_ui.dart' show GlobalCupertinoLocalizations;
+import 'package:flutter_localizations/flutter_localizations.dart' hide GlobalCupertinoLocalizations, GlobalMaterialLocalizations;
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:milestone/l10n/gen/app_localizations.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:milestone/utils/l10n/gen/app_localizations.dart';
 
 /// A helper function to pump a widget with Material app, theme, and localization support.
-/// 
+///
 /// This is useful for widget tests that need the full app context.
-/// 
+///
 /// Example:
 /// ```dart
 /// await tester.pumpApp(
